@@ -22,7 +22,7 @@
    * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
    * [Maputo, Mozambique](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Maputo,-Mozambique)
    * [Marrakech, Morocco](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Marrakech,-Mozambique)
-   * Monrovia (Liberia)
+   * [Monrovia, Liberia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Monrovia,-Liberia)
    * Nairobi (Kenya)
    * Tunis (Tunisia)
    * Windhoek (Namibia)
