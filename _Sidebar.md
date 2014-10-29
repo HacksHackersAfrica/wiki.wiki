@@ -1,7 +1,7 @@
 **[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
-   * Communication Strategies
+   * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
    * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
    * Intellectual Property
    * Membership Guidelines
