@@ -18,7 +18,7 @@
    * [Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
    * [Douala, Cameroon](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Douala,-Cameroon)
    * [Harare, Zimbabwe](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Harare,-Zimbabwe)
-   * Lagos (Nigeria)
+   * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
    * Lusaka (Zambia)
    * Maputo (Mozambique)
    * Marrakech (Morocco)
