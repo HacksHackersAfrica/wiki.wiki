@@ -12,7 +12,7 @@
 **African Chapters**
 
    * [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
-   * Cairo (Egypt)
+   * [Cairo, Egypt](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cairo,-Egypt)
    * Cape Town (South Africa)
    * Dakar (Senegal)
    * Dar es Salaam (Tanzania)
