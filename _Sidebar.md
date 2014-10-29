@@ -11,7 +11,7 @@
 
 **African Chapters**
 
-   * Abuja (Nigeria)
+   * [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
    * Cairo (Egypt)
    * Cape Town (South Africa)
    * Dakar (Senegal)
