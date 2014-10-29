@@ -21,7 +21,7 @@
    * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
    * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
    * [Maputo, Mozambique](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Maputo,-Mozambique)
-   * Marrakech (Morocco)
+   * [Marrakech, Morocco](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Marrakech,-Mozambique)
    * Monrovia (Liberia)
    * Nairobi (Kenya)
    * Tunis (Tunisia)
