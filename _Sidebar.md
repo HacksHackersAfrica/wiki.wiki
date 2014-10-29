@@ -1,54 +1,64 @@
-Wiki Home
+**Wiki Home**
 
-    Chapter Establishment
-    Communication Strategies
-    Governance Protocols
-    Intellectual Property
-    Membership Guidelines
-    Organising Meetings
-    Sponsorship Guidelines
-    Sitemap
+   * Chapter Establishment
+   * Communication Strategies
+   * Governance Protocols
+   * Intellectual Property
+   * Membership Guidelines
+   * Organising Meetings
+   * Sponsorship Guidelines
+   * Sitemap
 
-African Chapters
+**African Chapters**
 
-    Abuja (Nigeria)
-    Cairo (Egypt)
-    Cape Town (South Africa)
-    Dakar (Senegal)
-    Dar es Salaam (Tanzania)
-    Douala (Cameroon)
-    Harare (Zimbabwe)
-    Lagos (Nigeria)
-    Lusaka (Zambia)
-    Maputo (Mozambique)
-    Marrakech (Morocco)
-    Monrovia (Liberia)
-    Nairobi (Kenya)
-    Tunis (Tunisia)
-    Windhoek (Namibia)
-    Sitemap
+   * Abuja (Nigeria)
+   * Cairo (Egypt)
+   * Cape Town (South Africa)
+   * Dakar (Senegal)
+   * Dar es Salaam (Tanzania)
+   * Douala (Cameroon)
+   * Harare (Zimbabwe)
+   * Lagos (Nigeria)
+   * Lusaka (Zambia)
+   * Maputo (Mozambique)
+   * Marrakech (Morocco)
+   * Monrovia (Liberia)
+   * Nairobi (Kenya)
+   * Tunis (Tunisia)
+   * Windhoek (Namibia)
+   * Sitemap
 
-Additional Links
+**Additional Links**
 
-    [HacksHackers USA](http://www.hackshackers.com/)
-    [HacksHackers Latin America](http://www.meetup.com/HacksHackersBA/)
-    [International Centre for Journalists](http://www.icfj.org/)
-    [Africa Media Initiative](http://www.africanmediainitiative.org/)
+   * [HacksHackers USA](http://www.hackshackers.com/)
 
-Contact Information
+   * [HacksHackers Latin America](http://www.meetup.com/HacksHackersBA/)
 
-    Project Champion:
-    Justin Arenstein
-    [Email](mailto:justin.arenstein@africanmediainitiative.org) Justin, or follow him on [Twitter](https://twitter.com/#!/justinarenstein)
+   * [International Centre for Journalists](http://www.icfj.org/)
 
-    North Africa Community Manager:
-    Ayman Salah
-    [Email](mailto:aymanasalah@gmail.com) Ayman, or follow him on Twitter 
+   * [Africa Media Initiative](http://www.africanmediainitiative.org/)
 
-    East Africa Community Manager:
-    TBD
+**Contact Information**
 
-    [www.AfricanMediaInitiative.org](www.AfricanMediaInitiative.org)
+
+  1.  Project Champion:<br/>
+      Justin Arenstein<br/>
+      [Email](mailto:justin.arenstein@africanmediainitiative.org) Justin, or follow him on [Twitter](https://twitter.com/#!/justinarenstein)
+
+
+  2. North Africa Community Manager:<br/>
+     Ayman Salah<br/>
+    [Email](mailto:aymanasalah@gmail.com) Ayman, or follow him on Twitter <br/>
+
+
+
+  3. East Africa Community Manager:<br/>
+     TBD
+
+    
+  1. [www.AfricanMediaInitiative.org](www.AfricanMediaInitiative.org)
+
+
 
 
 
