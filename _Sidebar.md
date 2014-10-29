@@ -2,7 +2,7 @@
 
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * Communication Strategies
-   * Governance Protocols
+   * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
    * Intellectual Property
    * Membership Guidelines
    * Organising Meetings
