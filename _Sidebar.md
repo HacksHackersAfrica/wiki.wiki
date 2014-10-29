@@ -24,7 +24,7 @@
    * [Marrakech, Morocco](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Marrakech,-Mozambique)
    * [Monrovia, Liberia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Monrovia,-Liberia)
    * [Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
-   * Tunis (Tunisia)
+   * [Tunis, Tunisia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Tunis,-Tunisia)
    * Windhoek (Namibia)
    * Sitemap
 
