@@ -1,4 +1,4 @@
-Status: 
+# Status: 
 Chapter is in late startup phase, with Madijimba Yahya serving as Chapter Champion, and an ExCo about to be elected.
 
 |         Task         |                                                              Activity Details                                                             |   Status   | Responsible Person  | Database          |
