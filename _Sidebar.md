@@ -1,4 +1,4 @@
-**Wiki Home**
+**[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
    * Chapter Establishment
    * Communication Strategies
