@@ -3,7 +3,7 @@
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
    * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
-   * Intellectual Property
+   * [Intellectual Property](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Intellectual-Property)
    * Membership Guidelines
    * Organising Meetings
    * Sponsorship Guidelines
