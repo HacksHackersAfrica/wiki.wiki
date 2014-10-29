@@ -15,7 +15,7 @@
    * [Cairo, Egypt](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cairo,-Egypt)
    * [Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
    * [Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
-   * Dar es Salaam (Tanzania)
+   * [Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
    * Douala (Cameroon)
    * Harare (Zimbabwe)
    * Lagos (Nigeria)
