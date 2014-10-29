@@ -25,7 +25,7 @@
    * [Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
    * [Tunis, Tunisia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Tunis,-Tunisia)
    * [Windhoek, Namibia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Windhoek,-Namibia)
-   * Sitemap
+   
 
 **Additional Links**
 
