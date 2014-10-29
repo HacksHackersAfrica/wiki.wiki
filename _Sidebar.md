@@ -7,7 +7,6 @@
    * [Membership Guidelines](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Membership-Guidelines)
    * [Organising Meetings](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Organising-Meetings)
    * [Sponsorship Guidelines](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Sponsorship-Guidelines)
-   * Sitemap
 
 **African Chapters**
 
