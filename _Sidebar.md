@@ -19,7 +19,7 @@
    * [Douala, Cameroon](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Douala,-Cameroon)
    * [Harare, Zimbabwe](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Harare,-Zimbabwe)
    * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
-   * Lusaka (Zambia)
+   * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
    * Maputo (Mozambique)
    * Marrakech (Morocco)
    * Monrovia (Liberia)
