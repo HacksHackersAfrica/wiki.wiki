@@ -6,9 +6,9 @@ Intellectual Property is a critical issue in todays world and it forms for the c
 # IP Guidelines
 #### Key Principles
 
-    * Participants will be allowed to commercialize all innovations from the various Hacks/Hackers chapters. 
-    * IP from Hacks/Hackers events will be distributed to various chapters to see if the same can be re-used or rebuilt to suit the particular market conditions. 
-    * The idea from the hacks/hackers chapter is to increase use of technology in journalism, the IP model is built around this principle. Being open and fair to the innovator whilst strengthening media. 
+* Participants will be allowed to commercialize all innovations from the various Hacks/Hackers chapters. 
+* IP from Hacks/Hackers events will be distributed to various chapters to see if the same can be re-used or rebuilt to suit the particular market conditions. 
+* The idea from the hacks/hackers chapter is to increase use of technology in journalism, the IP model is built around this principle. Being open and fair to the innovator whilst strengthening media. 
 
 
 
@@ -27,9 +27,9 @@ Creative Commons licenses do not replace copyright, but are based upon it. They 
 
 Whenever a dispute arises, it should first be escalated to (in descending order of priority)
 
-    * the ExCo of the particular governing chapter along with the originators of the IP
-    * AMI
-    * Hacks/Hackers Global
+* the ExCo of the particular governing chapter along with the originators of the IP
+* AMI
+* Hacks/Hackers Global
 
 If all else fails, traditional legal channels can be considered. 
 
@@ -39,9 +39,9 @@ If all else fails, traditional legal channels can be considered.
 
 If the licensing model is considered inflexible, we will consider:
 
-    * Mozilla Public License.
-    * Hacktivismo Enhanced-Source Software License Agreement. 
-    * BSD licenses.
+* Mozilla Public License.
+* Hacktivismo Enhanced-Source Software License Agreement. 
+* BSD licenses.
 
 | XXX | XXX | XXX | XXX |
 |:---:|:---:|:---:|:---:|
