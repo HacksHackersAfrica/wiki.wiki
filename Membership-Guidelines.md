@@ -10,12 +10,12 @@ Membership guidelines for individuals are provided below.
 
 #### Journalists (Hacks)
 
-    Membership is open to all journalists. Only caveat is with regard to ethical issues
+Membership is open to all journalists. Only caveat is with regard to ethical issues
 
 
 #### Technologists (Hackers)
 
-    Anyone with a background in Software Development/Project management/Community building. 
+Anyone with a background in Software Development/Project management/Community building. 
 
 
 
