@@ -9,9 +9,9 @@ Annual elections will be held where the ExCo will be selected from existing chap
 
 The executive committee will comprise of:
 
-    A Chairman (who handles the direction of the chapter)
-    A treasurer (the AMI Representative, most of the time, who handles matters finance)
-    A Secretary (who handles minuting and day to day affairs of the chapter
+* A Chairman (who handles the direction of the chapter)
+* A treasurer (the AMI Representative, most of the time, who handles matters finance)
+* A Secretary (who handles minuting and day to day affairs of the chapter
 
  
 
@@ -34,18 +34,18 @@ The ExCo will be required to send in quarterly financials (they don't have to be
 
 Each Chapter will be required to develop an action plan around how they plan to develop. The plan, which will be sent in as a presentation, in either PowerPoint or PDF format should include but should not be limited to:
 
-    * Two slides on the current state of the chapter
-    * Two slides on the planned growth of the chapter (how does the chapter plan to recruit new members, how does the chapter plan to engage the community, media houses and increase entrenchment of the tech community and the media community).
-    * Planned events (major events that do not include the regular meetups)
-    * AOB (any other notes deemed necessary).
+* Two slides on the current state of the chapter
+* Two slides on the planned growth of the chapter (how does the chapter plan to recruit new members, how does the chapter plan to engage the community, media houses and increase entrenchment of the tech community and the media community).
+* Planned events (major events that do not include the regular meetups)
+* AOB (any other notes deemed necessary).
 
 # Developing an Annual Budget
 
 It should be a factor of.:
 
-    * Planned events (how many events are planned annually).
-    * Materials (for training etc)
-    * Other costs around the strategy.
+* Planned events (how many events are planned annually).
+* Materials (for training etc)
+* Other costs around the strategy.
 
 The budget of any chapter should necessarily be a result of the strategy document. 
 
