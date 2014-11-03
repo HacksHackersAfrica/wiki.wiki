@@ -63,10 +63,10 @@ HacksHackers Africa is part of the wider global movement, but our African chapte
 
 Another way that HacksHackers Africa differs from the wider global movement is that the African rollout of chapters is spearheaded by a single catalyst organisation, the African Media Initiative, with additional funding and material support from an alliance of other media development agencies. The key backers are:
 
-    The African Media Initiative (AMI) > provides each chapter with a seed grant to kickstart activities, followed by a 2yr subsidy to underwrite meetings, and a pan-African coordinator to help chapters, secure international speakers, and provide fundraising support.
-    The International Center for Journalists (ICFJ) > provides two digital strategists as pan-African project champions, & helps us network with chapters elsewhere in the Global South, including synergies with HacksHackers chapters in Latin America and the Middle East.
-    The Media Development Investment Fund (MDIF) > helps HacksHackers projects or startups prepare their funding pitches and business plans and helps connect eligible teams with Venture Capital or other funding partners.
-    The World Bank Institute (WBI) > has seed-funded the AfricanCommons platform that drives our umbrella web portal, co-funds our dBootcamps, & helps develop resources and tools.
+* [The African Media Initiative (AMI)](http://africanmediainitiative.org/)> provides each chapter with a seed grant to kickstart activities, followed by a 2yr subsidy to underwrite meetings, and a pan-African coordinator to help chapters, secure international speakers, and provide fundraising support.
+* [The International Center for Journalists (ICFJ)](http://www.icfj.org/) > provides two digital strategists as pan-African project champions, & helps us network with chapters elsewhere in the Global South, including synergies with HacksHackers chapters in Latin America and the Middle East.
+* [The Media Development Investment Fund (MDIF)](http://www.mdif.org/) > helps HacksHackers projects or startups prepare their funding pitches and business plans and helps connect eligible teams with Venture Capital or other funding partners.
+* [The World Bank Institute (WBI)](http://wbi.worldbank.org/wbi/) > has seed-funded the AfricanCommons platform that drives our umbrella web portal, co-funds our dBootcamps, & helps develop resources and tools.
 
 
 
