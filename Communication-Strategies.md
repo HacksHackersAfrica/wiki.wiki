@@ -23,7 +23,7 @@ Rhetoric is cheap.  In the tech and media worlds, your worth is determined by yo
 
 #### Twitter
 
-Like with the umbrella website, HacksHackers Africa operates a single umbrella Twitter profile, at @HHAfrica.  A single profile allows us to build a larger following than 10s of individual accounts, and also allows the wider HacksHackers community to learn about initiatives in the network outside of their home chapter.  Each chapter's ExCo is given sign-in credentials for the account -- with a strong warning to use the account wisely, because each Tweet they issue will be in the name of the 20,000 members of the HacksHackers Africa 'family'.
+Like with the umbrella website, HacksHackers Africa operates a single umbrella Twitter profile, at [@HHAfrica](https://twitter.com/HHAfrica).  A single profile allows us to build a larger following than 10s of individual accounts, and also allows the wider HacksHackers community to learn about initiatives in the network outside of their home chapter.  Each chapter's ExCo is given sign-in credentials for the account -- with a strong warning to use the account wisely, because each Tweet they issue will be in the name of the 20,000 members of the HacksHackers Africa 'family'.
 
 Where chapters want to create a localised discussion, they will use hashtags structured as follows: #HHnbo for Nairobi, or #HHjhb for Johannesburg, etc.
 
