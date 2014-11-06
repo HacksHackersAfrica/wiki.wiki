@@ -1,4 +1,4 @@
-<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/lagos-large.png" alt="Hacks Hackers Lagos"/></p>
+<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/lagos-large.png" alt="Hacks Hackers Lagos"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-lagos">Hacks Hackers Lagos Google Group</a></p>
 # Welcome
 Welcome to Lagos Hacks Hackers' Wiki.
 
