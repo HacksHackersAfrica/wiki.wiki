@@ -1,3 +1,4 @@
+<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/dar-large.png" alt="Hacks Hackers Dar Es Salaam"/></p>
 # Status
 In startup phase, with Mac-Jordan Degadjor as Chapter Champion.
 
