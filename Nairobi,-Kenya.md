@@ -1,3 +1,4 @@
+<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/nairobi-large.png" alt="Hacks Hackers Nairobi"/></p>
 # Status: 
 Chapter is in late startup phase, with Madijimba Yahya serving as Chapter Champion, and an ExCo about to be elected.
 
