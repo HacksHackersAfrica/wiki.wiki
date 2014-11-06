@@ -1,4 +1,4 @@
-<p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2013/11/africa_side.gif" alt="Hacks Hackers Africa"/></p>
+<p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/africa.png" alt="Hacks Hackers Africa"/></p>
 # Welcome
 
 Welcome to HacksHackers Africa.  This collaborative wiki is meant to give you some basic guidelines for setting up and running your own local chapter of HacksHackers.
