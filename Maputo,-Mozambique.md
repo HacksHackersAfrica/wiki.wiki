@@ -1,3 +1,4 @@
+<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/maputo-large.png" alt="Hacks Hackers Maputo"/></p>
 # Welcome
 Welcome to Maputo Hacks Hackers' Wiki.
 
