@@ -1,4 +1,5 @@
-<p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/africa.png" alt="Hacks Hackers Africa"/></p>
+![Hacks Hackers Africa Logo](http://hackshackersafrica.org/wp-content/uploads/2014/11/africa.png)
+
 # Welcome
 
 Welcome to HacksHackers Africa.  This collaborative wiki is meant to give you some basic guidelines for setting up and running your own local chapter of HacksHackers.
@@ -68,6 +69,5 @@ Another way that HacksHackers Africa differs from the wider global movement is t
 * [The International Center for Journalists (ICFJ)](http://www.icfj.org/) > provides two digital strategists as pan-African project champions, & helps us network with chapters elsewhere in the Global South, including synergies with HacksHackers chapters in Latin America and the Middle East.
 * [The Media Development Investment Fund (MDIF)](http://www.mdif.org/) > helps HacksHackers projects or startups prepare their funding pitches and business plans and helps connect eligible teams with Venture Capital or other funding partners.
 * [The World Bank Institute (WBI)](http://wbi.worldbank.org/wbi/) > has seed-funded the AfricanCommons platform that drives our umbrella web portal, co-funds our dBootcamps, & helps develop resources and tools.
-
 
 
