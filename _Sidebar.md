@@ -39,7 +39,7 @@
 
   1.  Project Champion:<br/>
       Justin Arenstein<br/>
-      [Email](mailto:justin.arenstein@africanmediainitiative.org) Justin, or follow him on [Twitter](https://twitter.com/#!/justinarenstein)
+      [Email](mailto:justinarenstein@gmail.com) Justin, or follow him on [Twitter](https://twitter.com/justinarenstein)
 
 
   2. East African Community Manager:<br/>
@@ -49,10 +49,12 @@
 
 
   3. Southern Africa Community Manager:<br/> 
-     TBD
+     Ray Joseph<br/>
+    [Email](mailto:<br/>
+    [Email](mailto:rayjoe@iafrica.com ) Ray, or follow him on [Twitter] (https://twitter.com/rayjoe)
 
     
-  1. [www.AfricanMediaInitiative.org](www.AfricanMediaInitiative.org)
+  1. [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
 
 
