@@ -50,7 +50,6 @@
 
   3. Southern Africa Community Manager:<br/> 
      Ray Joseph<br/>
-    [Email](mailto:<br/>
     [Email](mailto:rayjoe@iafrica.com ) Ray, or follow him on [Twitter] (https://twitter.com/rayjoe)
 
     
