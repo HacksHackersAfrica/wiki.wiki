@@ -42,13 +42,13 @@
       [Email](mailto:justin.arenstein@africanmediainitiative.org) Justin, or follow him on [Twitter](https://twitter.com/#!/justinarenstein)
 
 
-  2. North Africa Community Manager:<br/>
-     Ayman Salah<br/>
-    [Email](mailto:aymanasalah@gmail.com) Ayman, or follow him on Twitter <br/>
+  2. East African Community Manager:<br/>
+     Serah Rona<br/>
+    [Email](mailto:serah@codeforafrica.org ) Serah, or follow her on [Twitter] (https://twitter.com/CallMeAlien)
 
 
 
-  3. East Africa Community Manager:<br/>
+  3. Southern Africa Community Manager:<br/> 
      TBD
 
     
