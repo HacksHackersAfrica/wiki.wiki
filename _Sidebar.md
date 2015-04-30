@@ -47,13 +47,16 @@
     [Email](mailto:serah@codeforafrica.org ) Serah, or follow her on [Twitter] (https://twitter.com/CallMeAlien)
 
 
-
   3. Southern Africa Community Manager:<br/> 
      Ray Joseph<br/>
     [Email](mailto:rayjoe@iafrica.com ) Ray, or follow him on [Twitter] (https://twitter.com/rayjoe)
 
     
-  1. [Code for Africa](https://www.facebook.com/CodeForAfrica)
+  4. West African Community Manager:<br/> 
+     Tunde Akpeji<br/>
+    [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/rayjoe)
+
+  5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
 
 
