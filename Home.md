@@ -63,11 +63,9 @@ We aim to help members find inspiration and think in new directions, bringing to
 
 HacksHackers Africa is part of the wider global movement, but our African chapters differ from those in the US or elsewhere in a number of fundamental ways - primarily because the African chapters have adopted a more formal management model at chapter level, coupled with a formal continental umbrella network, to ensure good governance and to help secure the funding and resources that we need to be effective.
 
-Another way that HacksHackers Africa differs from the wider global movement is that the African rollout of chapters is spearheaded by a single catalyst organisation, the African Media Initiative, with additional funding and material support from an alliance of other media development agencies. The key backers are:
+Another way that HacksHackers Africa differs from the wider global movement is that the African rollout of chapters is spearheaded by a single catalyst organisation, Code for Africa, with additional funding and material support from an alliance of other media development agencies. The key backers are:
 
-* [The African Media Initiative (AMI)](http://africanmediainitiative.org/)> provides each chapter with a seed grant to kickstart activities, followed by a 2yr subsidy to underwrite meetings, and a pan-African coordinator to help chapters, secure international speakers, and provide fundraising support.
+* [Code for Africa (CfAfrica)](http://www.codeforafrica.org/)> provides each chapter with a seed grant to kickstart activities, followed by a 2yr subsidy to underwrite meetings, and a pan-African coordinator to help chapters, secure international speakers, and provide fundraising support.
 * [The International Center for Journalists (ICFJ)](http://www.icfj.org/) > provides two digital strategists as pan-African project champions, & helps us network with chapters elsewhere in the Global South, including synergies with HacksHackers chapters in Latin America and the Middle East.
-* [The Media Development Investment Fund (MDIF)](http://www.mdif.org/) > helps HacksHackers projects or startups prepare their funding pitches and business plans and helps connect eligible teams with Venture Capital or other funding partners.
-* [The World Bank Institute (WBI)](http://wbi.worldbank.org/wbi/) > has seed-funded the AfricanCommons platform that drives our umbrella web portal, co-funds our dBootcamps, & helps develop resources and tools.
-
+* [The World Bank Institute (WBI)](http://wbi.worldbank.org/wbi/) > has seed-funded the COMMONS platform that drives our web portal, co-funds our dBootcamps, & helps develop resources and tools.
 
