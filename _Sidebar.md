@@ -1,6 +1,6 @@
 **[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
-   * [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
+   * [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter)
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
    * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
