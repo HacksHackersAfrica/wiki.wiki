@@ -1,5 +1,6 @@
 **[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
+   * [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
    * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
@@ -57,7 +58,6 @@
     [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/rayjoe)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
-
 
 
 
