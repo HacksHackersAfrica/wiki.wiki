@@ -30,9 +30,9 @@
 **Additional Links**
 
    * [HacksHackers USA](http://www.hackshackers.com/)<br/>
-   * [HacksHackers Latin America](http://www.meetup.com/HacksHackersBA/)<br/>
+   * [HacksHackers Latin America](http://hhlatam.org/en/)<br/>
    * [International Centre for Journalists](http://www.icfj.org/)<br/>
-   * [Africa Media Initiative](http://www.africanmediainitiative.org/)
+   * [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
 **Contact Information**
 
