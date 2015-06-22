@@ -44,7 +44,7 @@
 
 
   2. East African Community Manager:<br/>
-     Serah Rona<br/>
+     Serah Rono<br/>
     [Email](mailto:serah@codeforafrica.org ) Serah, or follow her on [Twitter] (https://twitter.com/CallMeAlien)
 
 
