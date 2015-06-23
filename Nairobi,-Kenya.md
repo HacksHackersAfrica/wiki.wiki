@@ -1,7 +1,7 @@
 <p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/nairobi-large.png" alt="Hacks Hackers Nairobi"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-nairobi">Hacks Hackers Nairobi Google Group</a></p>
 
 # Status: 
-Chapter is in late startup phase, with Madijimba Yahya serving as Chapter Champion, and an ExCo about to be elected.
+Chapter is in late startup phase, with Serah Njambi Rono serving as Chapter Champion, and an ExCo about to be elected.
 
 |         Task         |                                                              Activity Details                                                             |   Status   | Responsible Person  | Database          |
 |:--------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------:|:----------:|---------------------|-------------------|
