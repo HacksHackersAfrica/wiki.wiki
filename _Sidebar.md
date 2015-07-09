@@ -18,6 +18,7 @@
    * [Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
    * [Douala, Cameroon](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Douala,-Cameroon)
    * [Harare, Zimbabwe](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Harare,-Zimbabwe)
+   * [Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
    * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
    * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
    * [Maputo, Mozambique](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Maputo,-Mozambique)
@@ -58,7 +59,6 @@
     [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/rayjoe)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
-
 
 
 
