@@ -1,5 +1,4 @@
-<p align="center"><a href="https://groups.google.com/forum/#!forum/hackshackers-kampala">Hacks Hackers Kampala Google Group</a></p>
-
+<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2015/07/mediumKampala.png" alt="Hacks Hackers Kampala"/><br/><a href="http://groups.google.com/forum/#!forum/hackshackers-kampala">Hacks Hackers Kampala Google Group</a></p>
 # Status: 
 Chapter is in late startup phase, with Richard Zulu serving as Chapter Champion, and an ExCo about to be elected.
 
