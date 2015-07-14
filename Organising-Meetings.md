@@ -47,7 +47,7 @@ Do you have a Theme? Does your theme touch on current affairs affecting the day 
 
 The best way to source for speakers is to 
 
-* contact other technology communities (if you need someone technology based.
+* Contact other technology communities (if you need someone technology based.
 * Contact the local media houses for someone in Media
 * Contact AMI for help in finding a speaker.
 
@@ -66,25 +66,25 @@ Venue is primarily dependent on
 * Mailing lists (GTUG/LUG's/Hacks/Hackers List). 
 * Twitter
 * Facebook
-* Blog posts
+* Blogposts
 
 
 
 #### Managing RSVPs
 
-* Event Brite
+* Eventbrite
 
 
 
 #### Recording the Meeting
 
-* Use of a simple smartphone to record audio woudl work well.. 
+* Use of a simple smartphone to record audio would work well...
 
 
 
 #### Reporting back to Members
 
-Each event should be followed by a blog post, preferably within 24 hours, so that members of the community who were unable to make it for the event can be aware of the traction made and the proceedings from the event.
+Each event should be followed by a blogpost - preferably within 24 hours - so that members of the community who were unable to make it for the event can be aware of the traction made and the proceedings from the event.
 
 
 # SWAG & freebies
@@ -94,7 +94,7 @@ Other than partner funded freebies, the rest would have to be made in general ac
 
 # Templates & toolkits
 
-These will be provided later..
+These will be provided later.
 
 
 
