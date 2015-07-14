@@ -1,8 +1,8 @@
 # Overview
 
-AMI will be funding the rollout of the various chapters and supporting the activities of the various chapters. The chapters will receive matching grants of up to 500 USD per month for their activities. Each chapter will need to fundraise for its activities.
+Code for Africa will be funding the rollout of the various chapters and supporting the activities of the various chapters. The chapters will receive matching grants of up to 500 USD per month for their activities. Each chapter will need to fundraise for its activities.
 
-# AMI Seed Grant
+# Code for Africa Seed Grant
 #### Criteria for Eligibility
 
 * You should be a chapter with a duly elected ExCo.
@@ -10,7 +10,7 @@ AMI will be funding the rollout of the various chapters and supporting the activ
 * The chapter should have in a place a 6 month plan for the activities it plans to undertake
 
 #### Matching Grants
-Africa Media Initiative (AMI) will match whatever the chapter is able to raise up to an upper limit of 500 USD monthly. These funds can be used for the following:
+Code for Africa will match whatever the chapter is able to raise up to an upper limit of 500 USD monthly. These funds can be used for the following:
 
 * Speaker honorarium
 * Refreshments
@@ -18,7 +18,7 @@ Africa Media Initiative (AMI) will match whatever the chapter is able to raise u
 
 
 # Venue Sponsorships
-As much as possible, AMI suggests the use of the co-creation facilities available in every territory. If there are none, the chapter can use some of the sponsorship funds to pay for a facility but preferably a low cost facility in a learning institute or alternatively seek out media houses/technology firms that are friends of the chapter to support with the same. 
+As much as possible, Code for Africa suggests the use of the co-creation facilities available in every territory. If there are none, the chapter can use some of the sponsorship funds to pay for a facility but preferably a low cost facility in a learning institute or alternatively seek out media houses/technology firms that are friends of the chapter to support with the same. 
 
 
 # Hackday Sponsorships
