@@ -2,7 +2,7 @@
 
 Code for Africa will be funding the rollout of the various chapters and supporting the activities of the various chapters. The chapters will receive matching grants of up to 500 USD per month for their activities. Each chapter will need to fundraise for its activities.
 
-# Code for Africa Seed Grant
+# Seed Grant
 #### Criteria for Eligibility
 
 * You should be a chapter with a duly elected ExCo.
