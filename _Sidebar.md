@@ -18,7 +18,6 @@
    * [Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
    * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
    * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
-   * [Marrakech, Morocco](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Marrakech,-Mozambique)
    * [Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
    
 
