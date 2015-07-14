@@ -56,7 +56,7 @@
     
   4. West African Community Manager:<br/> 
      Tunde Akpeji<br/>
-    [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/rayjoe)
+    [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/takpeji)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
