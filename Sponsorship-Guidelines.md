@@ -6,16 +6,14 @@ Code for Africa will be funding the rollout of the various chapters and supporti
 #### Criteria for Eligibility
 
 * You should be a chapter with a duly elected ExCo.
-* You should be a chapter with a duly elected and a Board.
-* The chapter should have in a place a 6 month plan for the activities it plans to undertake
+* You should be a chapter with a duly elected Board.
+* The chapter should have in place a 6-month plan for the activities it plans to undertake
 
 #### Matching Grants
 Code for Africa will match whatever the chapter is able to raise up to an upper limit of 500 USD monthly. These funds can be used for the following:
 
 * Speaker honorarium
 * Refreshments
-
-
 
 # Venue Sponsorships
 As much as possible, Code for Africa suggests the use of the co-creation facilities available in every territory. If there are none, the chapter can use some of the sponsorship funds to pay for a facility but preferably a low cost facility in a learning institute or alternatively seek out media houses/technology firms that are friends of the chapter to support with the same. 
