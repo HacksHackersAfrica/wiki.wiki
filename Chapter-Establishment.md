@@ -45,7 +45,7 @@ We shall have one chapter per city/major population center. If there is already 
 * Towns
 * Countries
 
-Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please  to discuss options.
+Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please contact pan-African Hacks/Hackers community co-ordinator Serah Rono to discuss options.
 
 #### Chapters must elect an Executive Committee
 
