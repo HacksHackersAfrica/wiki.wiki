@@ -63,10 +63,6 @@ Chapters must meet at least once per month (or more frequently depending on disc
 Annual General Meetings must be held to select new leaders/reappoint the current ones.
 
 
-#### Chapters must keep their web profile pages updated
-
-Chapters will be assigned a profile page on the umbrella HacksHackersAfrica.org website, with general information on the chapter, and a blog that is frequently updated with the monthly activity in the chapter.
-
 #### Chapters use a Google Groups mailing list as their primary communications channel.
 
 All Hacks/Hackers Africa chapters use Google Groups mailing lists as their primary management tool for member communications and membership management. It is important that everyone uses the same toolset, so that we have a standardised way for managing membership, events, and communication across the continent.
