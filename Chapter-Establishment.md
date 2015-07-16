@@ -74,9 +74,9 @@ All Hacks/Hackers Africa chapters use Google Groups mailing lists as their prima
 We would also like to request the various members to have Twitter and Github accounts, plus their Facebook and Google+ pages to make communication with the general public faster and easier.
 
 
-#### Chapters must adhere to the Hacks/Hackers Charter
+#### Chapters must adhere to the [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter)
 
-Chapters may undertake any activity reasonably related to and in furtherance of its purpose and the purpose and mission of the Hacks/Hackers Charter. 
+Chapters may undertake any activity reasonably related to and in furtherance of its purpose and the purpose and mission of the [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter). 
 
 
 
