@@ -16,5 +16,4 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
 4. Do you have a local chapter champion?
 5. Have you contacted one of the regional Hacks/Hackers Africa community coordinators?
 6. Have you worked with Hacks/Hackers Africa to create a Google Group mailing list for the chapter?
-7. Do you have evidence of your chapter's first meeting with a minimum of 20 participants?
-8. Have you selected/promoted a Twitter hashtag using the HH Africa format / template ie #HHnbo for HH Nairobi?
+7. Have you selected/promoted a Twitter hashtag using the HH Africa format / template ie #HHnbo for HH Nairobi?
