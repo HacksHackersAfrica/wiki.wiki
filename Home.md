@@ -8,7 +8,7 @@ This is not a public website.  It is only accessible to chapter ExCos and organi
 
 This wiki will grow as the African Hacks/Hackers community expands.  We welcome suggestions for streamlining or improving procedures, and will respond immediately to requests for guidance on issues that have not yet been covered by the wiki.
 
-# Current Hacks/Hackers Africa Chapters
+# Hacks/Hackers Africa Chapters
 
 [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
  | [Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
