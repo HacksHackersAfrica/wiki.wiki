@@ -6,21 +6,6 @@ This section covers the various communication protocols governing HH Africa chap
 
 Hacks/Hackers is all about building collaboration and community.  HH Africa therefore operates a single umbrella website, at http://HacksHackersAfrica.org, for all chapters on the continent.  A single website means that chapter members in Cape Town, on Africa's southern tip, can easily find out about projects, skills or resources that match their interests at our chapter in Cairo or Tunis, on Africa's northern shores.  It means that chapter members interested in building citizen reporting apps in Nairobi, on the east coast, will be able to collaborate with tech pioneers in Dakar on the west coast.  This strategy for shared resources and cross-border, intra-chapter collaboration is a central principle.
 
-#### Chapter page on the umbrella portal
-
-Each chapter will be granted its own 'home page' at a unique URL on the main site, the moment they have met the minimum criteria to be classified as "in incubation".  
-
-The URL will be something like http://Nairobi.HacksHackerAfrica.org, and will allow the chapter to manage its meet-ups, publicise its calendar of events, showcase interesting members or projects, blog about initiatives, and introduce its elected ExCo leadership. 
-
-#### Member profiles on the umbrella portal
-
-The heart of Hacks/Hackers is its members.  Each member will therefore be offered a profile page (which can sync with existing social media profiles, to take some of the hassle out of managing too many profiles).  The profile page will showcase the member's skills, experience, projects, and interest in collaboration with others.  It will serve as a calling card for possible collaborators, funders, or media partners who are searching for specific skills sets of tech solutions.
-
-#### Showcasing your events / projects
-
-Rhetoric is cheap.  In the tech and media worlds, your worth is determined by your work. Each chapter will therefore be encouraged to maintain active blogs on the HH Africa portal where they showcase their meet-ups, hackdays, and chapter projects.  They will also be encouraged to showcase chapter members who are spearheading particularly innovative projects. Our experience is that the chapters that are the most active bloggers are also the ones that attract the most funding or resources.
-
-
 # Social Media strategies
 
 #### Google Groups
