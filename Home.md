@@ -4,7 +4,7 @@
 
 Welcome to Hacks/Hackers Africa.  This collaborative wiki is meant to give you some basic guidelines for setting up and running your own local chapter of Hacks/Hackers.
 
-This is not a public website.  It is only accessible to chapter ExCos and organisers.  The wiki offers guidelines on how to recruit members, how to structure your chapter, how to build a page for your chapter on the African Hacks/Hackers web portal, and how to qualify for a seed grant and monthly subsidies to run your chapter.
+This is not a public website.  It is only accessible to chapter ExCos and organisers.  The wiki offers guidelines on how to recruit members, how to structure your chapter, and how to qualify for a seed grant and monthly subsidies to run your chapter.
 
 This wiki will grow as the African Hacks/Hackers community expands.  We welcome suggestions for streamlining or improving procedures, and will respond immediately to requests for guidance on issues that have not yet been covered by the wiki.
 
