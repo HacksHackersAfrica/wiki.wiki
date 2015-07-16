@@ -8,6 +8,7 @@ Code for Africa will be funding the rollout of the various chapters and supporti
 * You should be a chapter with a duly elected ExCo.
 * You should be a chapter with a duly elected Board.
 * The chapter should have in place a 6-month plan for the activities it plans to undertake
+* You should have evidence of your chapter's first meeting with a minimum of 20 participants. Photos, registration forms, a video, et al would suffice.
 
 #### Matching Grants
 Code for Africa will match whatever the chapter is able to raise up to an upper limit of 500 USD monthly. These funds can be used for the following:
