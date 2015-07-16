@@ -28,8 +28,8 @@ Creative Commons licenses do not replace copyright, but are based upon it. They 
 Whenever a dispute arises, it should first be escalated to (in descending order of priority)
 
 * the ExCo of the particular governing chapter along with the originators of the IP
-* AMI
-* Hacks/Hackers Global
+* Hacks/Hackers Africa
+* Code For Africa
 
 If all else fails, traditional legal channels can be considered. 
 
@@ -43,10 +43,5 @@ If the licensing model is considered inflexible, we will consider:
 * Hacktivismo Enhanced-Source Software License Agreement. 
 * BSD licenses.
 
-| XXX | XXX | XXX | XXX |
-|:---:|:---:|:---:|:---:|
-| XXX | XXX | XXX | XXX |
-| XXX | XXX | XXX | XXX |
-| XXX | XXX | XXX | XXX |
 
 
