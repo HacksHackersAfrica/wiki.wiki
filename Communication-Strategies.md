@@ -45,52 +45,8 @@ A single profile allows us to build a larger and more powerful following than ch
 
 Where chapters want to create a localised discussion, or market a local initiative, they use local hashtags structured as follows: #HHnbo for Nairobi, or #HHjhb for Johannesburg, etc.
 
-#### Google Plus
-
-Google Plus is a fast growing social network, with dynamic local Google Developer Group (GDG) communities of developers / technologiests that we want to tap into. Chapters are therefore encouraged to leverage the umbrella HH Africa community on Google Plus as part of their social media strategy.
-
-The same terms / strategies used on Facebook also apply to Google Plus. 
-
 #### Meetup
 
 HH Africa discourages the use of Meetup as a tool for managing meetings.
 
-Hacks/Hackers USA and Europe make extensive use of Meetup for managing their membership and events.  They are finding, however, that the platform doesn't allow them to export their member data and is also making it difficult to extract analytics for meetings or other activities.  They are therefore exploring alternatives to Meetup. 
-
-#### Other social media tools
-
-Github?
-Whatsapp?
-Others?
-
-
-# Marketing strategies
-
-#### T-Shirts & clothing
-
-XXX. 
-
-
-#### Banners & branding
-
-XXX.
-
-
-#### SWAG & freebies
-
-XXX. 
-
-
-#### Public Relations strategies
-
-XXX.:
-
-    * XXX.
-    * XXX. 
-    * XXX.
-
-| XXX | XXX | XXX | XXX |
-|:---:|:---:|:---:|:---:|
-| XXX | XXX | XXX | XXX |
-| XXX | XXX | XXX | XXX |
-| XXX | XXX | XXX | XXX |
+Hacks/Hackers USA and Europe make extensive use of Meetup for managing their membership and events.  They are finding, however, that the platform doesn't allow them to export their member data and is also making it difficult to extract analytics for meetings or other activities.  They are therefore exploring alternatives to Meetup.
