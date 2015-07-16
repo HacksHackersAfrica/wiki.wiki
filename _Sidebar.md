@@ -1,6 +1,6 @@
 **[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
-   * [What is Hacks/Hackers?] (https://github.com/HacksHackersAfrica/wiki/wiki/What-is-Hacks-Hackers%3F)
+   * [What is Hacks/Hackers Africa?] (https://github.com/HacksHackersAfrica/wiki/wiki/About-Hacks-Hackers-Africa)
    * [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter)
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
@@ -53,6 +53,5 @@
     [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/takpeji)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
-
 
 
