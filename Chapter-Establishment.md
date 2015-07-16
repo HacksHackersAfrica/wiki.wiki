@@ -45,7 +45,7 @@ We shall have one chapter per city/major population center. If there is already 
 * Towns
 * Countries
 
-Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please contact Hacks/Hackers pan-African coordinator Serah Njambi-Rono to discuss options.
+Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please  to discuss options.
 
 #### Chapters must elect an Executive Committee
 
@@ -58,7 +58,7 @@ These positions are valid for a maximum period of three terms (where each term i
 
 #### Chapters must meet monthly
 
-Chapters must meet at least one per month (or more frequently depending on discussion content/speakers). 
+Chapters must meet at least once per month (or more frequently depending on discussion content/speakers). 
 
 Annual General Meetings must be held to select new leaders/reappoint the current ones.
 
