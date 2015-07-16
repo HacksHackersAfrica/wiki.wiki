@@ -49,7 +49,7 @@ The best way to source for speakers is to
 
 * Contact other technology communities (if you need someone technology based.
 * Contact the local media houses for someone in Media
-* Contact AMI for help in finding a speaker.
+* Contact Code For Africa for help in finding a speaker.
 
 #### Selecting & securing the Venue
 
@@ -63,7 +63,7 @@ Venue is primarily dependent on
 
 #### Marketing the Event
 
-* Mailing lists (GTUG/LUG's/Hacks/Hackers List). 
+* Mailing lists (GDGs/Hacks/Hackers List). 
 * Twitter
 * Facebook
 * Blogposts
