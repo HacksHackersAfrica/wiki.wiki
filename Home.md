@@ -11,14 +11,14 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
 # Current Hacks/Hackers Africa Chapters
 
 [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
-|[Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
-|[Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
-|[Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
-|[Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
-|[Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
-|[Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
-|[Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
-|[Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
+ |[Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
+ |[Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
+ |[Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
+ |[Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
+ |[Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
+ |[Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
+ |[Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
+ |[Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
 
 # Checklist for setting up a new Hacks/Hackers Africa chapter
 
