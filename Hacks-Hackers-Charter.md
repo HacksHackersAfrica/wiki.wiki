@@ -2,7 +2,7 @@
 
 We want a productive, happy and agile community that can welcome new ideas, improve every process every year, and foster collaboration between groups with very different needs, interests and skills. We gain strength from diversity, and actively seek participation from those who enhance it. 
 
-This code of conduct exists to ensure that diverse groups collaborate to mutual advantage and enjoyment. We expect it to be honored by everyone who is a part of the HacksHackers community
+This code of conduct exists to ensure that diverse groups collaborate to mutual advantage and enjoyment. We expect it to be honored by everyone who is a part of the Hacks/Hackers community
 
 
 ### RULE ONE: Be Considerate
@@ -23,7 +23,7 @@ Disagreements, social and technical, are normal, but we do not allow them to per
 ### RULE SIX: Ask for help when unsure
 Nobody is expected to be perfect in this community. Asking questions early avoids many problems later, so questions are encouraged, though they may be directed to the appropriate forum. Those who are asked should be responsive and helpful.
 
-### RULE SEVEN: Step down considerately_
+### RULE SEVEN: Step down considerately
 When somebody leaves or disengages from the community, we ask that they do so in a way that minimises disruption to the project. They should tell people they are leaving and take the proper steps to ensure that others can pick up where they left off.
 
 _*These guidelines are modeled after the Ubuntu Code of Conduct, and likewise licensed under Creative Commons Attribution-Share Alike 3.0._
