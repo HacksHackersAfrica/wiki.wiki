@@ -1,4 +1,4 @@
-# HacksHackers Charter
+# Hacks/Hackers Charter
 
 We want a productive, happy and agile community that can welcome new ideas, improve every process every year, and foster collaboration between groups with very different needs, interests and skills. We gain strength from diversity, and actively seek participation from those who enhance it. 
 
