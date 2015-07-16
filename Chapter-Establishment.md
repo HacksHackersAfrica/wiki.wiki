@@ -140,7 +140,7 @@ Do we have:
 *     Evidence that you elected a founding ExCo of a minimum of 4 people?
 *     Contact with the regional HH Africa community coordinator?
 *     A gGroup registered by HH Africa for the chapter?
-*     A Twitter account using the HH Africa format / template?
+*     A Twitter hashtag using the HH Africa format / template ie #HHnbo for HH Nairobi?
 *     Access to the HH Africa Portal?
 
 
