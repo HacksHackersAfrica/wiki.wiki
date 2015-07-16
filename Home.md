@@ -8,7 +8,7 @@ This is not a public website.  It is only accessible to chapter ExCos and organi
 
 This wiki will grow as the African Hacks/Hackers community expands.  We welcome suggestions for streamlining or improving procedures, and will respond immediately to requests for guidance on issues that have not yet been covered by the wiki.
 
-# Checklist for setting up a new chapter
+# Checklist for setting up a new Hacks/Hackers Africa chapter
 
 1. Have you [learned what Hacks/Hackers is](https://github.com/HacksHackersAfrica/wiki/wiki/What-is-Hacks-Hackers%3F)?
 2. Have you [read the Hacks/Hackers charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter) and the [communication strategy guide](https://github.com/HacksHackersAfrica/wiki/wiki/Communication-Strategies)?
