@@ -8,6 +8,18 @@ This is not a public website.  It is only accessible to chapter ExCos and organi
 
 This wiki will grow as the African Hacks/Hackers community expands.  We welcome suggestions for streamlining or improving procedures, and will respond immediately to requests for guidance on issues that have not yet been covered by the wiki.
 
+# Current Hacks/Hackers Africa Chapters
+
+[Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
+|[Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
+|[Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
+|[Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
+|[Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
+|[Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
+|[Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
+|[Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
+|[Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
+
 # Checklist for setting up a new Hacks/Hackers Africa chapter
 
 1. Have you [learned what Hacks/Hackers Africa is](https://github.com/HacksHackersAfrica/wiki/wiki/What-is-Hacks-Hackers%3F)?
