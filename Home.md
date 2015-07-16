@@ -18,6 +18,12 @@ Local chapter activities typically include talks, workshops, hackdays, demo days
 
 Beyond being a catalyst and match-maker, Hacks/Hackers Africa is a knowledge repository. We help find the tools, resources, and people to translate ideas into tangible projects. This includes developing tutorials, support communities, and toolkits, as well as helping to design courses or curricula where none exist.
 
+# Checklist for setting up a new chapter
+
+1. Have you [read the Hacks/Hackers charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter) and the [communication strategy guide](https://github.com/HacksHackersAfrica/wiki/wiki/Communication-Strategies)?
+2. Have you elected [an executive committee of at least four people](https://github.com/HacksHackersAfrica/wiki/wiki/Governance-Protocols)? 
+
+
 # What's behind the Name?
 
 Journalists sometimes call themselves “hacks,” a tongue-in-cheek term for someone who can churn out words in any situation. Hackers use the digital equivalent of duct tape to whip out code. 
