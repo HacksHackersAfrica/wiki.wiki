@@ -15,6 +15,7 @@
    * [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
    * [Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
    *  [Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
+   *  [Johannesburg, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Johannesburg,-South-Africa)
    * [Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
    * [Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
    * [Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
