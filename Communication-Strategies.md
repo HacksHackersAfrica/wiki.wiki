@@ -32,6 +32,8 @@ Where chapters want to create a localised discussion, or market a local initiati
 
 #### Meetup
 
-HH Africa discourages the use of Meetup as a tool for managing meetings.
+HH Africa **discourages** the use of Meetup as a tool for managing meetings.
 
 Hacks/Hackers USA and Europe make extensive use of Meetup for managing their membership and events.  They are finding, however, that the platform doesn't allow them to export their member data and is also making it difficult to extract analytics for meetings or other activities.  They are therefore exploring alternatives to Meetup.
+
+In the meantime, [here is a great Google Forms template](https://docs.google.com/forms/d/1FK4TelsHWNQ194V0kEFGyFfu0wvhDuMrVBY9k0XBasY/edit?usp=sharing) you should adapt and use to get members to register for your local Hacks/Hackers meetups
