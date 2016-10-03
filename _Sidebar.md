@@ -40,7 +40,7 @@
 
 
   2. East African Community Manager:<br/>
-     Serah Rono<br/>
+     Lillian Nduati<br/>
     [Email](mailto:lillian@codeforafrica.org ) Lillian, or follow her on [Twitter] (https://twitter.com/NanaNduati)
 
 
