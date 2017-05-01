@@ -17,6 +17,7 @@ You can either have a single keynote speaker, who presents in-depth on a major t
 
 Here are three samples of what your meetup agenda for a 1,5hr event could look like:
 
+1.) Keynote Speaker:
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
@@ -26,6 +27,7 @@ Here are three samples of what your meetup agenda for a 1,5hr event could look l
 
 Or, alternatively:
 
+2.) Quick-Fire Presentations:
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
@@ -37,6 +39,7 @@ Or, alternatively:
 
 Or, alternatively:
 
+3.) Panel Discussion:
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
@@ -49,8 +52,17 @@ Or, alternatively:
 
 #### Workshops & Seminars
 
-Workshops should generally be used to inform the Hacks/Hackers in a more detailed forum, more about their topical themes (for instance, if it's increasing use of Wikipedia, you could have a session over a weekend training Journalists on how to document and ensure that their articles get credence on the platform). 
+Hacks/Hackers chapters also regularly convene short training events, where members are taught new digital skills or tools. Training events usually take two common forms, namely:
 
+1.) Workshops:
+
+Workshops are generally led by an instructor (preferably supported by a couple of support trainers), who focuses on teaching participants a set of clearly defined skills or tools. Everyone hates being lectured at, so try to design your workshops to be interactive, experiential (meaning: learning-by-doing) and visual (meaning: ensure that there are clear examples for complex concepts). 
+
+You should remember that meetups take place in the evenings or on weekends, and that time is limited. You should therefore be realistic about what is possible within 1,5hrs or 2hrs in the evenings, or during a half-day workshop on the weekends. The best workshops are those that limit the focus to just one new skill or one new tool, to ensure that participants get the time and 1-on-1 attention necessary to master it during the workshop.
+
+Topics that have worked well in the past include either 101-type introductions or more advanced masterclasses on spreadsheets (probably the single most important skill for data journalists), or scraping (meaning: how to extract content from a website), or how to use a specific data visualisation toolkit (for example: how to create a map, or a chart, etc). This should not limit your focus ... but try to target topics or skills that your chapter members have expressed an interest in.
+
+Ensure that your trainer has prepared hand-outs or online courseware ahead of the event. Also try to prepare datasets or other content that participants will use during the exercises well ahead of the event.
 
 #### Hackdays & Codejams
 
