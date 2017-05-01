@@ -1,4 +1,4 @@
-![Hacks Hackers Africa Logo](http://hackshackersafrica.org/wp-content/uploads/2014/11/africa.png)
+![Hacks Hackers Africa Logo](https://cdn-images-1.medium.com/max/229/1*peqyFDwhEYZXSqT99EiDRA.png)
 
 # Welcome
 
