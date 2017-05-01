@@ -46,12 +46,12 @@
 
   3. Southern Africa Community Manager:<br/> 
      Ashlin Simpson<br/>
-    [Email](mailto:ashlin@codeforafrica.org ) Ashlin, or follow her on [Twitter] (https://twitter.com/AshlinSimpson)
+    [Email](mailto:ashlin@codeforafrica.org ) Ashlin, or follow her on [Twitter](https://twitter.com/AshlinSimpson)
 
     
   4. West African Community Manager:<br/> 
      Nkechi Okwuone<br/>
-    [Email](mailto:nkechi@codefornigeria.org ) Nkechi, or follow her on [Twitter] (https://twitter.com/enkayfreda)
+    [Email](mailto:nkechi@codefornigeria.org ) Nkechi, or follow her on [Twitter](https://twitter.com/enkayfreda)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
