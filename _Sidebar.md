@@ -34,24 +34,24 @@
 **Contact Information**
 
 
-  1.  Project Champion:<br/>
+  1.  HH Africa Co-Founder:<br/>
       Justin Arenstein<br/>
       [Email](mailto:justinarenstein@gmail.com) Justin, or follow him on [Twitter](https://twitter.com/justinarenstein)
 
 
-  2. East African Community Manager:<br/>
+  2. Pan-African Community Manager:<br/>
      Lillian Nduati<br/>
     [Email](mailto:lillian@codeforafrica.org ) Lillian, or follow her on [Twitter] (https://twitter.com/NanaNduati)
 
 
   3. Southern Africa Community Manager:<br/> 
-     Ray Joseph<br/>
-    [Email](mailto:rayjoe@iafrica.com ) Ray, or follow him on [Twitter] (https://twitter.com/rayjoe)
+     Ashlin Simpson<br/>
+    [Email](mailto:ashlin@codeforafrica.org ) Ashlin, or follow her on [Twitter] (https://twitter.com/AshlinSimpson)
 
     
   4. West African Community Manager:<br/> 
-     Tunde Akpeji<br/>
-    [Email](mailto:tunde.akpeji@gmail.com ) Tunde, or follow him on [Twitter] (https://twitter.com/takpeji)
+     Nkechi Okwuone<br/>
+    [Email](mailto:nkechi@codefornigeria.org ) Nkechi, or follow her on [Twitter] (https://twitter.com/enkayfreda)
 
   5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
 
