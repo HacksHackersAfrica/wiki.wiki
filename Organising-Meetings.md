@@ -17,7 +17,8 @@ You can either have a single keynote speaker, who presents in-depth on a major t
 
 Here are three samples of what your meetup agenda for a 1,5hr event could look like:
 
-1.) Keynote Speaker
+1.) Keynote Speaker:
+
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
@@ -27,7 +28,8 @@ Here are three samples of what your meetup agenda for a 1,5hr event could look l
 
 Or, alternatively:
 
-2.) Quick-Fire Presentations
+2.) Quick-Fire Presentations:
+
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
@@ -39,7 +41,8 @@ Or, alternatively:
 
 Or, alternatively:
 
-3.) Panel Discussion
+3.) Panel Discussion:
+
 5min - Welcome from an ExCo member<br/>
 10min - Chapter Projects / Activity Report-Back (by an ExCo member or Chapter champion)<br/>
 15min - Q&A and Discussion<br/>
