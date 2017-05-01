@@ -23,7 +23,7 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
 
 [This map](https://callmealien.cartodb.com/viz/11b1a036-1335-11e5-8c60-0e43f3deba5a/embed_map) outlines all Hacks/Hackers chapters and what phase they are currently in.
 
-# Checklist for setting up a new Hacks/Hackers Africa chapter
+# Checklist for setting up a new chapter
 
 1. Have you [learned what Hacks/Hackers Africa is](https://github.com/HacksHackersAfrica/wiki/wiki/About-Hacks-Hackers-Africa)?
 2. Have you [read the Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter) and the [communication strategy guide](https://github.com/HacksHackersAfrica/wiki/wiki/Communication-Strategies)?
