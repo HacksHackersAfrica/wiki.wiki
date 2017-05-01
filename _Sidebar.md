@@ -41,7 +41,7 @@
 
   2. Pan-African Community Manager:<br/>
      Lillian Nduati<br/>
-    [Email](mailto:lillian@codeforafrica.org ) Lillian, or follow her on [Twitter] (https://twitter.com/NanaNduati)
+    [Email](mailto:lillian@codeforafrica.org ) Lillian, or follow her on [Twitter](https://twitter.com/NanaNduati)
 
 
   3. Southern Africa Community Manager:<br/> 
