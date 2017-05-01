@@ -13,7 +13,7 @@
 **African Chapters**
 
    * [Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
-   * [Addis Ababa, Ethiopia] (https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
+   * [Addis Ababa, Ethiopia](https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
    *  [Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
    *  [Johannesburg, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Johannesburg,-South-Africa)
    * [Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
