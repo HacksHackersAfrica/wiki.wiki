@@ -1,6 +1,6 @@
 **[Wiki Home](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki)**
 
-   * [What is Hacks/Hackers Africa?] (https://github.com/HacksHackersAfrica/wiki/wiki/About-Hacks-Hackers-Africa)
+   * [What is Hacks/Hackers Africa?](https://github.com/HacksHackersAfrica/wiki/wiki/About-Hacks-Hackers-Africa)
    * [Hacks/Hackers Charter](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Charter)
    * [Chapter Establishment](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Chapter-Establishment)
    * [Communication Strategies](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Communication-Strategies)
