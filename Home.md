@@ -4,22 +4,22 @@
 
 Welcome to Hacks/Hackers Africa.  This collaborative wiki is meant to give you some basic guidelines for setting up and running your own local chapter of Hacks/Hackers.
 
-This is not a public website.  It is only accessible to chapter ExCos and organisers.  The wiki offers guidelines on how to recruit members, how to structure your chapter, and how to qualify for a seed grant and monthly subsidies to run your chapter.
+This is not a public website.  It is only accessible to chapter ExCos and organisers.  The wiki offers guidelines on how to recruit members, how to structure your chapter, and how to qualify for a seed grant and monthly subsidies from Code for Africa to run your chapter.
 
 This wiki will grow as the African Hacks/Hackers community expands.  We welcome suggestions for streamlining or improving procedures, and will respond immediately to requests for guidance on issues that have not yet been covered by the wiki.
 
 # Hacks/Hackers Africa Chapters
 
-[Abuja, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
- | [Addis Ababa, Ethiopia](https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
- | [Cape Town, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
- | [Johannesburg, South Africa](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Johannesburg,-South-Africa)
- | [Dakar, Senegal](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
- | [Dar Es Salaam, Tanzania](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
- | [Kampala, Uganda](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
- | [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
- | [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
- | [Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
+[Abuja (in Nigeria)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
+ | [Addis Ababa (in Ethiopia)](https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
+ | [Cape Town (in South Africa)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
+ | [Freetown (in Sierra Leone)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Freetown,-Sierra-Leone)
+ | [Dakar (in Senegal)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
+ | [Dar Es Salaam (in Tanzania)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
+ | [Kampala (in Uganda)](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
+ | [Lagos (in Nigeria)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
+ | [Lusaka (in Zambia)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
+ | [Nairobi (in Kenya)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
 
 [This map](https://callmealien.cartodb.com/viz/11b1a036-1335-11e5-8c60-0e43f3deba5a/embed_map) outlines all Hacks/Hackers chapters and what phase they are currently in.
 
