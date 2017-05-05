@@ -12,9 +12,11 @@ Chapters are self-governing, but there is a central four-person Hacks/Hackers Af
 #### A chapter is ...
 
 * A member-driven, non-profit association of civic innovators interested in reinventing the way that news and journalism work
-* An association managed by a democratically elected executive committee (ExCo)
+* A voluntary association managed by a democratically elected executive committee (ExCo)
 * A place to meet smart and innovative people, who are interested in sharing information and collaborating on projects
-* A place for journalists who are keen on getting a better grip of new technologies. 
+* A place for journalists who are keen on getting a better grip of new technologies.
+* A place for technologists who are keen to populate their platforms and tools with compelling content.
+* A place for digital creatives who want to go beyond just creating eye-candy to building impactful solutions. 
 * A place to find/recruit/work with technologists/journalists who are on the bleeding edge of new technology. 
 
 
@@ -35,7 +37,7 @@ Membership to Hacks/Hackers is open to anyone in the journalism and technology s
 
 #### Minimum number of Members
 
-Forty members should be the minimum, with a healthy balance of journalism and technology stakeholders, to start the chapter in any location. All individuals and organizations falling within the defined scope of the Chapter shall be eligible for membership without discrimination.
+Forty members should ultimately be the minimum target, with a healthy balance of journalism and technology and digital creative stakeholders, to start the chapter in any location. All individuals and organizations falling within the defined scope of the Chapter shall be eligible for membership without discrimination.
 
 #### Chapters are city / region based
 
@@ -43,15 +45,14 @@ We shall have one chapter per city/major population center. If there is already 
 
 * Cities
 * Towns
-* Countries
 
-Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please contact pan-African Hacks/Hackers community co-ordinator Serah Rono to discuss options.
+Depending on the size of the technology/journalist ecosystem in an area, subgroups can be created. Please contact pan-African Hacks/Hackers community co-ordinator [Lillian Nduati](lillian@codeforafrica.org) to discuss options.
 
 #### Chapters must elect an Executive Committee
 
 Chapters manage themselves. This means that members will elect an Executive Committee (ExCo) of a minimum of four but preferably six people. The ExCo will appoint its own chairman, and will assign other members to portfolios.
 
-Obligatory portfolios include the Chairperson, and a person responsible for the administrative tasks in the chapter, who is appointed as the Secretary. The Chapter should also elect a person responsible for the finances, as Treasurer. The deputy Treasurer position is reserved for an CfAfrica-designated representative, to help give donors comfort that there is independent oversight of any donations / sponsorships. 
+Obligatory portfolios include the Chairperson, and a person responsible for the administrative tasks in the chapter, who is appointed as the Secretary. The Chapter should also elect a person responsible for the finances, as Treasurer. The deputy Treasurer position is reserved for an Code for Africa-designated representative, to help give donors comfort that there is independent oversight of any donations / sponsorships. 
 
 These positions are valid for a maximum period of three terms (where each term is one year).
 
