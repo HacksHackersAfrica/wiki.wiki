@@ -7,6 +7,7 @@
    * [Governance Protocols](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Governance-Protocols)
    * [Intellectual Property](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Intellectual-Property)
    * [Membership Guidelines](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Membership-Guidelines)
+   * [Hacks/Hackers Organiser's Guide]
    * [Organising Meetings](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Organising-Meetings)
    * [Sponsorship Guidelines](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Sponsorship-Guidelines)
 
