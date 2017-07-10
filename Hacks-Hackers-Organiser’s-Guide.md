@@ -1,4 +1,3 @@
-# **HACKS/HACKERS ORGANISER'S GUIDE**  
 
 ## Introduction
 Over the past four years, Code for Africa Hacks/Hackers have learned a lot about how to build sustainable, civic hacking groups and bring 21st century government practices and products to their cities. Based on these lessons, we’ve compiled this playbook to help Hacks/Hackers organizers get started.
