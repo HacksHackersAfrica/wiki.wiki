@@ -11,7 +11,7 @@ Thank you to the United States Digital Service and Code for America Brigade for 
 
 
 ### Table of Contents  
-[ORGANISE]([[internal link| ## ORGANISE]])  
+ORGANISE  
 + Host Hacks/Hackers sessions  
 + Cultivate community partnerships   
  
