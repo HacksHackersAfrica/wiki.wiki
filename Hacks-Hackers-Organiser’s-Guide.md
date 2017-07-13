@@ -133,7 +133,7 @@ Your Hacks/Hackers will need tools to communicate with one another and build pro
 + Update your Hacks/Hackers city chapter to the Hacks/Hackers Africa Wiki. (Contact the Hacks/Hackers Africa Lead to add you to the HH Africa GitHub.)
 + Send your Hacks/Hackers’ city chapter details (location, team members etc) to the Hacks/Hackers Africa Lead to update to the Hacks/Hackers Africa  website. 
 + Choose a forum tool for your Hacks/Hackers country chapter to share resources and have online discussions. A good example is the [Hacks/Hackers NBO Google Group](https://groups.google.com/forum/#!forum/hackshackers-nairobi).
-+ Ensure that all your team members are added on to the [Code For Africa Slack channel](code4africa.slack.com) which is the main team communication and project management tool used by Code For Africa.
++ Ensure that all your team members are added on to the [Code For Africa Slack channel](https://code4africa.slack.com/messages) which is the main team communication and project management tool used by Code For Africa.
 
 **Key Questions**
 - What tools does our Hacks/Hackers need to get its work done?
