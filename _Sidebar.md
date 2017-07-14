@@ -54,6 +54,6 @@
      Nkechi Okwuone<br/>
     [Email](mailto:nkechi@codefornigeria.org ) Nkechi, or follow her on [Twitter](https://twitter.com/enkayfreda)
 
-  5. [Code for Africa](https://www.facebook.com/CodeForAfrica)
+  5. [Facebook - Code for Africa](https://www.facebook.com/CodeForAfrica)
 
 
