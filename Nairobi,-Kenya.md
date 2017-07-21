@@ -1,4 +1,4 @@
-<p align="center"><img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/nairobi-large.png" alt="Hacks Hackers Nairobi"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-nairobi">Hacks Hackers Nairobi Google Group</a></p>
+<p align="center"><img src="https://drive.google.com/open?id=0B3hoc12QfB25TFhXY1BTTnBNLUE" alt="Hacks Hackers Nairobi"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-nairobi">Hacks Hackers Nairobi Google Group</a></p>
 
 # Status: 
 Chapter is in late startup phase, with Serah Njambi Rono serving as Chapter Champion, and an ExCo about to be elected.
