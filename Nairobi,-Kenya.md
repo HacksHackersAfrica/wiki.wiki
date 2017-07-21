@@ -7,7 +7,7 @@ Chapter is in active phase, with [Catherine Gicheru](https://twitter.com/cgicher
 **Twitter**: [@HacksHackersNBO](https://twitter.com/HacksHackersNBO) Hashtag = [#HHNBO](https://twitter.com/search?q=%23HHNBO&src=typd)  
 **Medium**: [Hacks Hackers Africa](https://medium.com/hacks-hackers-africa)  
 **Facebook**: [Hacks/Hackers Africa Facebook page](https://www.facebook.com/HacksHackersAfrica/)
-## Contact Information:  
+### Contact Information:  
 **Email**: [catherine@codeforkenya.org](mailto:catherine@codeforkenya.org)  
 **Phone Number**: +254 (0)727 588 456  
 **Physical Address**: [Nairobi Garage](https://www.google.com/maps/place/Nairobi+Garage/@-1.29882,36.7906393,17z/data=!4m5!3m4!1s0x0:0x111775bb295f8d1f!8m2!3d-1.2988202!4d36.792828), 8th Floor, Pinetree Plaza, Kaburu Drive, Off Ngong Road, Nairobi.
