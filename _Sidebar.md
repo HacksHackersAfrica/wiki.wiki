@@ -23,7 +23,7 @@
    * [Lagos, Nigeria](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
    * [Lusaka, Zambia](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
    * [Nairobi, Kenya](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
-   * [Yaounde, Cameroon] (https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Yaounde,-Cameroon)
+   * [Yaounde, Cameroon](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Yaounde,-Cameroon)
    
 
 **Additional Links**
