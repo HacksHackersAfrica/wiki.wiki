@@ -1,9 +1,9 @@
 # Overview {Picked from the FabLab model}
 
-Intellectual Property is a critical issue in todays world and it forms for the capital basis for many firms. In this regard, we realize that in every H/H chapter, we will be creating IP that will be useful to the journalism community at large. Whilst we don't entirely advocate for the GNU licensing model as we believe everyone should be rewarded for their innovations, we also believe that innovations that are built out in the Hacks/Hackers chapter will be useful to the media community in Africa and possibly globally as well. 
+Intellectual Property is a critical issue in todays world and it forms for the capital basis for many firms. In this regard, we realize that in every H/H chapter, we will be creating Intellectual Property (IP) that will be useful to the journalism community at large. Whilst we don't entirely advocate for the GNU licensing model as we believe everyone should be rewarded for their innovations, we also believe that innovations that are built out in the Hacks/Hackers chapter will be useful to the media community in Africa and possibly globally as well. 
 
 
-# IP Guidelines
+# Intellectual Property Guidelines
 #### Key Principles
 
 * Participants will be allowed to commercialize all innovations from the various Hacks/Hackers chapters. 
