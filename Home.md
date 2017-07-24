@@ -20,6 +20,7 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
  | [Lagos (in Nigeria)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
  | [Lusaka (in Zambia)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
  | [Nairobi (in Kenya)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
+ | [Yaounde (in Cameroon)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Yaounde,-Cameroon)
 
 [This map](https://callmealien.cartodb.com/viz/11b1a036-1335-11e5-8c60-0e43f3deba5a/embed_map) outlines all Hacks/Hackers chapters and what phase they are currently in.
 
