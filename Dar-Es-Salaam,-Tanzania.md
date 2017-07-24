@@ -9,7 +9,7 @@ Chapter is in active phase, with [Tulanana Bohela](https://twitter.com/tulanana)
 **Facebook**: [Hacks/Hackers Africa Facebook page](https://www.facebook.com/HacksHackersAfrica/)
 ### Contact Information:  
 **Email**: [tulanana@gmail.com](mailto:tulanana@gmail.com)  
-**Phone Number**: +255 (0)767 836 821 
+**Phone Number**: +255 (0)767 836 821  
 **Physical Address**: Mezzanine Floor, Building No. 14, Corner of India / Zanaki Street, Dar es Salaam, Tanzania.
 
 
