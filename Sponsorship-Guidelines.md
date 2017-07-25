@@ -10,7 +10,7 @@ Code for Africa will be funding the rollout of the various chapters and supporti
 * The chapter should have in place a 6-month plan for the activities it plans to undertake
 * You should have evidence of your chapter's first meeting with a minimum of 20 participants. Photos, registration forms, a video, et al would suffice.
 
-**NB:** Read the [Hacks/Hackers governance protocols] (https://github.com/HacksHackersAfrica/wiki/wiki/Governance-Protocols) to find out more about creating an ExCo, board and action plan.
+**NB:** Read the [Hacks/Hackers governance protocols](https://github.com/HacksHackersAfrica/wiki/wiki/Governance-Protocols) to find out more about creating an ExCo, board and action plan.
 
 #### Matching Grants
 Code for Africa will match whatever the chapter is able to raise up to an upper limit of 500 USD monthly. These funds can be used for the following:
