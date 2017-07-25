@@ -118,7 +118,7 @@ Venue is primarily dependent on
 
 #### Managing RSVPs
 
-* Eventbrite
+* Google Form RSVP 
 
 
 
