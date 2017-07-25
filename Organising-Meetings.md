@@ -135,7 +135,7 @@ Each event should be followed by a blogpost - preferably within 24 hours - so th
 
 # SWAG & freebies
 
-Other than partner funded freebies, the rest would have to be made in general accordance to Hacks/Hacker branding guidlines..
+Other than partner funded freebies, the rest would have to be made in general accordance to Hacks/Hacker branding guidelines..
 
 
 # Templates & toolkits
