@@ -4,7 +4,7 @@
 Chapter is in active phase, with [Catherine Gicheru](https://twitter.com/cgicheru1) serving as Chapter Lead, and ExCo comprised of [Lillian Nduati](https://twitter.com/NanaNduati), [Soila Kenya](https://twitter.com/saweelar), [Muthoni Wanyoike](https://twitter.com/_tabbz), [Eric Mugendi](https://twitter.com/mougendi), and [Kwasi Gachie](https://twitter.com/KwasiJon).  
 ### Number of active members:  
 ### Social Media Links:  
-**Twitter**: [@HacksHackersNBO](https://twitter.com/HacksHackersNBO) Hashtag = [#HHNBO](https://twitter.com/search?q=%23HHNBO&src=typd)  
+**Twitter Hashtag** = [#HHNBO](https://twitter.com/search?q=%23HHNBO&src=typd)  
 **Medium**: [Hacks Hackers Africa](https://medium.com/hacks-hackers-africa)  
 **Facebook**: [Hacks/Hackers Africa Facebook page](https://www.facebook.com/HacksHackersAfrica/)
 ### Contact Information:  
