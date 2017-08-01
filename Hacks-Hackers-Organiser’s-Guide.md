@@ -2,7 +2,7 @@
 ## Introduction
 Over the past four years, Code for Africa Hacks/Hackers have learned a lot about how to build sustainable, civic hacking groups and bring 21st century government practices and products to their cities. Based on these lessons, we’ve compiled this guide to help Hacks/Hackers organizers get started.
 
-This guide is a work in progress. We will continue to update the content, design, and format. Please email us at XXXXXXXXXXXXX with any questions or feedback. 
+This guide is a work in progress. We will continue to update the content, design, and format. Please send us a message on our [Facebook Page](https://www.facebook.com/HacksHackersAfrica/) with any questions or feedback. 
 
 Thank you to the United States Digital Service and Code for America Brigade for [playbook inspiration](https://playbook.cio.gov).  
 
