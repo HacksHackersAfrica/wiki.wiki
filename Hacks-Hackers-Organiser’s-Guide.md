@@ -65,7 +65,7 @@ These partners bring subject matter expertise to a Hacks/Hackers, skills around 
 
 **Resources**  
 + [Creating and maintaining partnerships](http://ctb.ku.edu/en/creating-and-maintaining-partnerships) (Community Tool Box)  
-+ [Hacks/Hackers Planning Checklist](https://docs.google.com/document/d/1LqwmrS43DfBCoKCKr5LHreNUEF7FQq3Uy3R0ysF7wzQ/edit?usp=sharing) 
++ [Hacks/Hackers Planning Checklist](https://docs.google.com/document/d/1LqwmrS43DfBCoKCKr5LHreNUEF7FQq3Uy3R0ysF7wzQ/edit?usp=sharing) (Hacks/Hackers NBO)
 
 ## INFRASTRUCTURE  
 
