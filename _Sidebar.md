@@ -36,7 +36,7 @@
    * [Code for Africa on Twitter](https://twitter.com/Code4Africa)
    * [Code for Africa Medium publication](https://medium.com/code-for-africa)
    * [Code for Africa Photo Repository](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA)
-   * [Hacks/Hackers Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSc_ZuGaUSd-cF7bjAcq4cjN2GzrU2Zllw6aZvC9E94RuaQ1TQ/viewform?usp=sf_link)
+   * [Hacks/Hackers Event Registration Form](http://bit.ly/2w0Xcs6)
 
 **Contact Information**
 
