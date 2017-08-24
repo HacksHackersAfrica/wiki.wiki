@@ -5,7 +5,7 @@
 
 3. Find a unified coherent visual style (or language) for HH communications. Decide on photos vs illustrations vs typography only. Arriving at a house style will make the design aspect much easier.  
 
-4. Avoid overusing text in the images. If you're going to use text, then find a simple way to break it into "bite sizes" using spacers so that readers in a rush can immediately absorb & understand it.  
+4. Avoid overusing text in the images. If you use text, find a simple way to break it into "bite sizes" using spacers so that readers in a rush can immediately absorb & understand it.  
  
 5. As a media organisation we need to ensure that our grammar is always 100% correct in our public communications. Check for spelling and grammatical errors always. 
 
