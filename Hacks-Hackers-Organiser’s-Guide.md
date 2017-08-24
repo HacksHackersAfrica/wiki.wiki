@@ -45,6 +45,11 @@ Hosting regular (monthly) Hacks/Hackers sessions are primary activities for Hack
 + How will the work continue from an event? (Post-event)  
 + What research can be done to prepare attendees for the event?  
 
+**Resources**:
++ [Hacks/Hackers Event RSVP Form](http://bit.ly/2w0Xcs6)  
++ [Post-event Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfrNzh2XOrOVACBjk-SO2_8j7f6ExyBSECVVRx0Gwqz4pLkmw/viewform)  
+
+
 
 ### Cultivate community partnerships  
 Community organizations are an important part of the equation when tackling the biggest problems in our cities. Community organizations include foundations, social service nonprofits, and educational institutions.  
