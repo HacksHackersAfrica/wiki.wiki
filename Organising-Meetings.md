@@ -140,7 +140,7 @@ Other than partner funded freebies, the rest would have to be made in general ac
 
 # Templates & toolkits
 
-[RSVP Form Template](https://docs.google.com/a/codeforafrica.org/forms/d/1LOwZdw3msTca4kkRNYSb6Ne4XxM9Btgv1NQ9uJHkDbQ/edit?usp=sharing)
+[Hacks/Hackers Event RSVP Form](http://bit.ly/2w0Xcs6)
 
 
 
