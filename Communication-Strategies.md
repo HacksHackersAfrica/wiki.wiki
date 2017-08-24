@@ -18,7 +18,9 @@ One of HH Africa's major objectives is to break through the silos or ghettos tha
 
 HH Africa does this by connecting likeminded people or organisations across international borders and socio-economic boundaries.  We therefore maintain a single umbrella Facebook page, at https://www.facebook.com/HacksHackersAfrica.  Membership of this page stood at 32,000+ members in June 2015.  That makes it the largest single pan-African community of civic technologists and digital news pioneers.
 
-Chapters use the Facebook page to advertise their events or initiatives, post photos afterwards, and call for collaboration on joint projects.  The HH Africa secretariat helps amplify these messages through paid advertising and other social media marketing.
+Chapters use the Facebook page to advertise their events or initiatives, post photos afterwards, and call for collaboration on joint projects.  The HH Africa secretariat helps amplify these messages through paid advertising and other social media marketing.  
+
++ Please see the [social media branding guidelines](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Branding-Guidelines)
 
 Designated chapter ExCo members are granted management credentials on the page, so that they can post regular updates from their chapters.  Take a look at the minimum standards, formats, and topic-types to help craft your posts.  Ensure that your posts are edited for proper grammar, that you use hashtags properly, and that you use URL links properly.  Sloppy, misleading, or off-topic posts annoy members and is viewed as spam.  Any sub-standard posts will therefore be deleted by the HH Africa secretariat.  Repeated sub-standard postings will spark a review of your credentials.
 
