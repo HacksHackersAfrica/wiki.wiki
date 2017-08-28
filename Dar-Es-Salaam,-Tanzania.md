@@ -1,4 +1,4 @@
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=0BziYb5D0_RBmRk1JbDdxS2JVS2M"> <alt="Hacks Hackers Nairobi"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-nairobi">Hacks Hackers Nairobi Google Group</a></p>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=0B0yd9NmqxjWQYmJobWFYOERqeDQ"> <alt="Hacks Hackers Nairobi"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-nairobi">Hacks Hackers Nairobi Google Group</a></p>
 
 ### Status: ACTIVE since 2012
 Chapter is in active phase, with [Tulanana Bohela](https://twitter.com/tulanana) serving as Chapter Lead, and ExCo comprised of xxxxxx.  
