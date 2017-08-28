@@ -1,2 +1,2 @@
-<p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/dakar-large.png" alt="Hacks Hackers Dakar" /> </p>
+<p align="center"> <img src="https://drive.google.com/uc?export=view&id=0B0yd9NmqxjWQSnI4Y3BoNV9zWXM" alt="Hacks Hackers Dakar" /> </p>
 Coming soon.
