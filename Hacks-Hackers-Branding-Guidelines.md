@@ -1,5 +1,5 @@
 # Rules for Effective Social Media Visual Communications for Hacks/Hackers  
-1. Successful social media artwork uses colour schemes that offer good contrast between the text & the rest of the image, so that the writing is easy to read on a small screen and/ or when readers are in a hurry.  
+1. Successful social media artwork uses colour schemes that offer good contrast between the text and the rest of the image, so that the writing is easy to read on a small screen and/ or when readers are in a hurry.  
 
 2. The same goes for the images selected for any Hacks/Hackers artwork: they need to have as little background "static" or clutter as possible, so that viewers immediately know what they're looking at. You've got seconds to get your message across, before viewers scroll to the next item in their newsfeed.  
 
