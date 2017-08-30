@@ -33,7 +33,7 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
 4. Do you have a local chapter champion?
 5. Have you contacted one of the regional Hacks/Hackers Africa community coordinators?
 6. Have you worked with Hacks/Hackers Africa to [create a Google Group mailing list](https://github.com/HacksHackersAfrica/wiki/wiki/Communication-Strategies) for the chapter?
-7. Have you selected/promoted a Twitter hashtag using the HH Africa format / template ie #HHnbo for HH Nairobi?
+7. Have you selected/promoted a Twitter hashtag using the HH Africa format / template ie #HHNBO for HH Nairobi?
 8. Have you read the [Hacks/Hackers Africa membership guidelines](https://github.com/HacksHackersAfrica/wiki/wiki/Membership-Guidelines) to learn how to create a good community around your chapter?
 
 Once you have completed all the steps, consult the [Hacks/Hackers sponsorship guidelines](https://github.com/HacksHackersAfrica/wiki/wiki/Sponsorship-Guidelines) to find out how you can apply for seed funding to help support your new chapter.
