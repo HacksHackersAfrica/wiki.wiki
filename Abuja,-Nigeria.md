@@ -1,4 +1,4 @@
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=0B3hoc12QfB25RUlIalhuSktETmc"> <alt="Hacks Hackers Abuja"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-lagos">Hacks Hackers Lagos Google Group</a></p>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=0B0yd9NmqxjWQM1RYLTMxSlhJS0U"> <alt="Hacks Hackers Abuja"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-lagos">Hacks Hackers Lagos Google Group</a></p>
 
 ### Status: INCUBATION
 Chapter is in incubation phase, with [Nkechi Okwuone](https://twitter.com/enkayfreda) serving as Chapter Lead, and ExCo comprised of xxxxxx.  
