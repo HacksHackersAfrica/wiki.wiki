@@ -15,7 +15,7 @@ Before the invited speaker/s, all meetups always have a short report-back sessio
 
 You can either have a single keynote speaker, who presents in-depth on a major topical issue or project, or alternatively you can have a series of quick-fire speakers who either present back-to-back on a related topic or who are part of a panel discussion. The best events are those with a clear focus, so it is important to ensure that your speakers stick to a coherent theme or topic. The best panel discussions are those with strong moderators, where panelists have a real debate rather than simply reading from their notes.
 
-Here are three samples of what your meetup agenda for a 1,5hr event could look like:
+Here are three samples of what your meetup agenda for a 1.5hr event could look like:
 
 1.) Keynote Speaker:
 
@@ -144,16 +144,5 @@ Other than partner funded freebies, the rest would have to be made in general ac
 
 
 
-# Checklist for Organisers
-
-XXX.:
-
-* XXX.
-* XXX. 
-* XXX.
-
-| XXX | XXX | XXX |
-|:---:|:---:|:---:|
-| XXX | XXX | XXX |
-| XXX | XXX | XXX |
-| XXX | XXX | XXX |
+# Checklist for Organisers  
+[Hacks/Hackers Planning Checklist](https://docs.google.com/document/d/1LqwmrS43DfBCoKCKr5LHreNUEF7FQq3Uy3R0ysF7wzQ/edit?usp=sharing)
