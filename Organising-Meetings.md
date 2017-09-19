@@ -9,7 +9,7 @@ Remember that your community is volunteering its time and attention to attend yo
  
 All chapters are required to host at least one meetup per month, to ensure that the community gets an opportunity to network and share insights or opportunities. 
 
-Ordinary Hacks/Hackers meetings tend to run for 1,5hrs to a maximum of 2hrs and usually start with some remarks from a member of the chapter ExCo, to set expectations and the pace for the meeting. The ExCo member introduces the event speakers, and serves as MC for the rest of the event.
+Ordinary Hacks/Hackers meetings tend to run for 1.5hrs to a maximum of 2hrs and usually start with some remarks from a member of the chapter ExCo, to set expectations and the pace for the meeting. The ExCo member introduces the event speakers, and serves as MC for the rest of the event.
 
 Before the invited speaker/s, all meetups always have a short report-back session that updates members on projects or chapter activities and that allows for some discussion about the activities. This part of the meeting usually runs for 30min.
 
