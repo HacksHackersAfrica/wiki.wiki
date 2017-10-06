@@ -164,7 +164,7 @@ Humanizing the theory behind your work and sharing a captivating narrative will 
 - Download the official Hacks/Hackers logos and branding kit here.
 - [Hacks/Hackers Branding Guidelines](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Branding-Guidelines)
 - Code for Africa Logos
-- Code for Africa [photo repository](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA)
+- Code for Africa [photo repository](https://photos.app.goo.gl/5jUR869M96H8tI5B3)
 - How to make an Amazing Slide Deck *************
 - Hacks/Hackers Media Tips
 - [How to Blog](http://www.smartchicagocollaborative.org/how-to-blog/)  (Smart Chicago)
