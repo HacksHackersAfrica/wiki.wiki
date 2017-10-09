@@ -79,7 +79,7 @@ There will be a network of potential clients/investors who will be reachable in 
 
 # Budgets
 
-Budgets will be incumbent on the sponsorship available.
+Budgets will be incumbent on the sponsorship available.  
 +[Hacks/Hackers Budget Template](https://docs.google.com/spreadsheets/d/1pgV1LFCs_-9Znoi9kFCEzYAlHtTa0rohOLEi0F1DkSE/edit?usp=sharing)
 
 
