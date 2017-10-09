@@ -47,7 +47,8 @@ Hosting regular (monthly) Hacks/Hackers sessions are primary activities for Hack
 
 **Resources**:
 + [Hacks/Hackers Event RSVP Form](http://bit.ly/2w0Xcs6)  
-+ [Post-event Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfrNzh2XOrOVACBjk-SO2_8j7f6ExyBSECVVRx0Gwqz4pLkmw/viewform)  
++ [Post-event Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfrNzh2XOrOVACBjk-SO2_8j7f6ExyBSECVVRx0Gwqz4pLkmw/viewform)
++ [Hacks/Hackers Budget Template](https://docs.google.com/spreadsheets/d/1pgV1LFCs_-9Znoi9kFCEzYAlHtTa0rohOLEi0F1DkSE/edit?usp=sharing)  
 
 
 
