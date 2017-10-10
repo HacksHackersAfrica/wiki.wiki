@@ -13,16 +13,17 @@ This wiki will grow as the African Hacks/Hackers community expands.  We welcome 
 [Abuja (in Nigeria)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Abuja,-Nigeria)
  | [Addis Ababa (in Ethiopia)](https://github.com/HacksHackersAfrica/wiki/wiki/Addis-Ababa,-Ethiopia)
  | [Cape Town (in South Africa)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Cape-Town,-South-Africa)
- | [Freetown (in Sierra Leone)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Freetown,-Sierra-Leone)
+ | [Casablanca, Morocco](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Casablanca,-Morocco)
  | [Dakar (in Senegal)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dakar,-Senegal)
  | [Dar Es Salaam (in Tanzania)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Dar-Es-Salaam,-Tanzania)
+ | [Freetown (in Sierra Leone)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Freetown,-Sierra-Leone)
+ | [Johannesburg (in South Africa)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Johannesburg,-South-Africa)
  | [Kampala (in Uganda)](https://github.com/HacksHackersAfrica/wiki/wiki/Kampala,-Uganda)
  | [Lagos (in Nigeria)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lagos,-Nigeria)
  | [Lusaka (in Zambia)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Lusaka,-Zambia)
  | [Nairobi (in Kenya)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Nairobi,-Kenya)
  | [Yaounde (in Cameroon)](https://github.com/HacksHackersAfrica/wiki.HacksHackersAfrica.org/wiki/Yaounde,-Cameroon)
 
-[This map](https://callmealien.cartodb.com/viz/11b1a036-1335-11e5-8c60-0e43f3deba5a/embed_map) outlines all Hacks/Hackers chapters and what phase they are currently in.
 
 # Checklist for setting up a new chapter  
 **Please go through the [Hacks/Hackers Organiser's Guide](https://github.com/HacksHackersAfrica/wiki/wiki/Hacks-Hackers-Organiser’s-Guide).**
