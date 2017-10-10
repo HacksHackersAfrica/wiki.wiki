@@ -1,4 +1,4 @@
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=XXXXXX"> <alt="Hacks Hackers Yaounde"/><br/>Hacks Hackers Yaounde</p>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=XXXXXX"> <alt="Hacks Hackers Yaounde"/><br/> # Hacks Hackers Yaounde</p>
 
 ### Status: INCUBATION 
 Chapter is in incubation phase, with [Charlie Martial Ngounou](https://twitter.com/cmngounou) serving as Chapter Lead, and ExCo comprised of xxxxxx.  
