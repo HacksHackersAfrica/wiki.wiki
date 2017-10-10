@@ -1,6 +1,5 @@
 <p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/capetown-large.png" alt="Hacks Hackers CapeTown" /></p>
-# Status
-In startup phase, with [Ray Joseph](http://www.linkedin.com/profile/view?id=48912875&locale=en_US&trk=tyah) as Chapter Champion.
+<p align="center">[Hacks/Hackers Cape Town](https://groups.google.com/forum/#!forum/hackshackers-capetown)
 
 | Task                 | Activity Details                                                                                                                         |   Status  | Responsible Person |       Database      |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------|:---------:|:------------------:|:-------------------:|
