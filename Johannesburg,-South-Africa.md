@@ -1,6 +1,5 @@
 <p align="center"> <img src="https://farm1.staticflickr.com/309/19750818243_7755d2a21a_z.jpg" width="640" height="495" alt="hacks-hackers-joburg-logo-normal" /></p>
-# Status
-In startup phase, with [Siyabonga Africa](https://www.linkedin.com/profile/preview?locale=en_US&trk=prof-0-sb-preview-primary-button) as Chapter Champion.
+<p align="center"> <a href="https://groups.google.com/forum/#!forum/hackshackers-johannesburg">Hacks Hackers Johannesburg Google Group</a></p>
 
 | Task                 | Activity Details                                                                                                                         |   Status  | Responsible Person |       Database      |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------|:---------:|:------------------:|:-------------------:|
