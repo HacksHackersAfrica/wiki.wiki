@@ -1,5 +1,5 @@
 <p align="center"> <img src="http://hackshackersafrica.org/wp-content/uploads/2014/11/capetown-large.png" alt="Hacks Hackers CapeTown" /></p>
-<p align="center"> alt=[Hacks/Hackers Cape Town](https://groups.google.com/forum/#!forum/hackshackers-capetown)
+<p align="center"> <alt=[Hacks/Hackers Cape Town](https://groups.google.com/forum/#!forum/hackshackers-capetown) /></p>
 
 | Task                 | Activity Details                                                                                                                         |   Status  | Responsible Person |       Database      |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------|:---------:|:------------------:|:-------------------:|
