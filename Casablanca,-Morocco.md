@@ -1,4 +1,4 @@
-<alt="Hacks Hackers Casablanca"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-casablanca">Hacks Hackers Casablanca Google Group</a></p>
+<p align="center"><alt="Hacks Hackers Casablanca"/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-casablanca">Hacks Hackers Casablanca Google Group</a></p>
 
 ### Status: INCUBATION
 Chapter is active with Fadwa Kamal serving as Chapter Lead  
