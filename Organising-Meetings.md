@@ -61,7 +61,7 @@ Hacks/Hackers chapters also regularly convene short training events, where membe
 
 Workshops are generally led by an instructor (preferably supported by a couple of support trainers), who focuses on teaching participants a set of clearly defined skills or tools. Everyone hates being lectured at, so try to design your workshops to be interactive, experiential (meaning: learning-by-doing) and visual (meaning: ensure that there are clear examples for complex concepts). 
 
-You should remember that meetups take place in the evenings or on weekends, and that time is limited. You should therefore be realistic about what is possible within 1,5hrs or 2hrs in the evenings, or during a half-day workshop on the weekends. The best workshops are those that limit the focus to just one new skill or one new tool, to ensure that participants get the time and 1-on-1 attention necessary to master it during the workshop.
+You should remember that meetups take place in the evenings or on weekends, and that time is limited. You should therefore be realistic about what is possible within 1.5hrs or 2hrs in the evenings, or during a half-day workshop on the weekends. The best workshops are those that limit the focus to just one new skill or one new tool, to ensure that participants get the time and 1-on-1 attention necessary to master it during the workshop.
 
 Topics that have worked well in the past include either 101-type introductions or more advanced masterclasses on spreadsheets (probably the single most important skill for data journalists), or scraping (meaning: how to extract content from a website), or how to use a specific data visualisation toolkit (for example: how to create a map, or a chart, etc). This should not limit your focus ... but try to target topics or skills that your chapter members have expressed an interest in.
 
@@ -94,9 +94,9 @@ Do you have a Theme? Does your theme touch on current affairs affecting the day 
 
 The best way to source for speakers is to 
 
-* Contact other technology communities (if you need someone technology based.
+* Contact other technology communities (if you need someone technology based)
 * Contact the local media houses for someone in Media
-* Contact Code For Africa for help in finding a speaker.
+* Contact Code For Africa for help in finding a speaker
 
 #### Selecting & securing the Venue
 
@@ -104,7 +104,7 @@ Venue is primarily dependent on
 
 * Cost - Budget
 * Accessibility - Is it easily accessible by public modes of transport
-* Community - basically, any hub that already aggregates the tech community or media community is a good bet as they probably have taken care of the previous two issues and even if they haven't, the benefits from having a centralized pool of people who would like to participate outweigh the potential inconveniences. 
+* Community - basically, any hub that already aggregates the tech community or media community is a good bet as they probably have taken care of the previous two issues and even if they haven't, the benefits from having a centralized pool of people who would like to participate outweigh the potential inconveniences
 
 
 
