@@ -146,4 +146,4 @@ Other than partner funded freebies, the rest would have to be made in general ac
 
 
 # Checklist for Organisers  
-[Hacks/Hackers Planning Checklist](https://docs.google.com/document/d/1LqwmrS43DfBCoKCKr5LHreNUEF7FQq3Uy3R0ysF7wzQ/edit?usp=sharing)
+[Sample Hacks/Hackers Planning Checklist (Make a copy and edit where necessary)](https://docs.google.com/document/d/1LqwmrS43DfBCoKCKr5LHreNUEF7FQq3Uy3R0ysF7wzQ/edit?usp=sharing)
