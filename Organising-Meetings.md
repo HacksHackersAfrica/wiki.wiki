@@ -141,7 +141,8 @@ Other than partner funded freebies, the rest would have to be made in general ac
 
 # Templates & toolkits
 
-[Hacks/Hackers Event RSVP Form](http://bit.ly/2w0Xcs6)
+[Hacks/Hackers Event RSVP Form](http://bit.ly/2w0Xcs6)  
+[How to write a Hacks/Hackers blog post](https://docs.google.com/document/d/1waSDDaigSjmSuNwcUL_wm62NciktULCuEO_QBiSwjtI/edit?usp=sharing)
 
 
 
