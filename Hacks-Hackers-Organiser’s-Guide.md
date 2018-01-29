@@ -168,7 +168,7 @@ Humanizing the theory behind your work and sharing a captivating narrative will 
 - Code for Africa [photo repository](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA)
 - How to make an Amazing Slide Deck *************
 - Hacks/Hackers Media Tips
-- [How to Blog](http://www.smartchicagocollaborative.org/how-to-blog/)  (Smart Chicago)
+- [How to write a Hacks/Hackers blog post](https://docs.google.com/document/d/1waSDDaigSjmSuNwcUL_wm62NciktULCuEO_QBiSwjtI/edit?usp=sharing)  
 - [Using Twitter to boost your event](http://www.smartchicagocollaborative.org/using-twitter-to-boost-your-event/) (Smart Chicago)
 
 
