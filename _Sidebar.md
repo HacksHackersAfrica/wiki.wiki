@@ -38,7 +38,9 @@
    * [Code for Africa on Twitter](https://twitter.com/Code4Africa)
    * [Code for Africa Medium publication](https://medium.com/code-for-africa)
    * [Code for Africa Photo Repository](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA)
-   * [Hacks/Hackers Event Registration Form](http://bit.ly/2w0Xcs6)
+   * [Hacks/Hackers Event Registration Form](http://bit.ly/2w0Xcs6)  
+   * [StoryLab Academy Wiki](https://github.com/CodeForAfrica/Academy/wiki)  
+   * [Code for Africa Wiki](https://github.com/CodeForAfrica/wiki/wiki)
 
 **Contact Information**
 
