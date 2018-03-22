@@ -12,10 +12,15 @@ Chapter is active with [Nkechi Okwuone](https://twitter.com/enkayfreda) serving 
 **Email**: [nkechi@codefornigeria.org](mailto:nkechi@codefornigeria.org)  
 **Phone Number**: +234 (0) 806 343 3101  
 **Physical Address**: 
+**Website**: www.codefornigeria.org
+**Email**: info@codefornigeria.org
+**Physical Address**: 7 Ibinyinka Close, Off Amodu Ojikutu,
+                      Victoria Island, Lagos, Nigeria.
+
 
 **Read our blog posts:**
-                  Title: [Building a new generation of digital journalists in Nigeria](bit.ly/2ubNqGu)
-                  Title: [Data ladies, digital sensors and how to tell better stories](bit.ly/2Gbe075)
-                         bit.ly/2Gbe075
+ [Building a new generation of digital journalists in Nigeria](bit.ly/2ubNqGu)
+ [Data ladies, digital sensors and how to tell better stories](bit.ly/2Gbe075)
+                      
 
 
