@@ -10,6 +10,6 @@ Chapter is in active phase, with [Nkechi Okwuone](https://twitter.com/enkayfreda
 ### Contact Information:  
 **Email**: [nkechi@codefornigeria.org](mailto:nkechi@codefornigeria.org)  
 **Phone Number**: +234 (0) 806 343 3101  
-**Physical Address**: 
+**Physical Address**: 7 Ibinyinka close, Off Amodu Ojukitu, Victoria Island Lagos, Nigeria. 
 
 
