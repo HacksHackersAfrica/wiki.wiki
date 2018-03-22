@@ -7,9 +7,15 @@ Chapter is active with [Nkechi Okwuone](https://twitter.com/enkayfreda) serving 
 **Twitter**: Hashtag = [#HHABJ](https://twitter.com/search?q=%23HHABJ&src=typd)  
 **Medium**: [Hacks Hackers Africa](https://medium.com/hacks-hackers-africa)  
 **Facebook**: [Hacks/Hackers Africa Facebook page](https://www.facebook.com/HacksHackersAfrica/)
+**Instagram**: [codefornigeria_](https://www.instagram.com/codefornigeria_/)
 ### Contact Information:  
 **Email**: [nkechi@codefornigeria.org](mailto:nkechi@codefornigeria.org)  
 **Phone Number**: +234 (0) 806 343 3101  
 **Physical Address**: 
+
+**Read our blog posts:**
+                  Title: [Building a new generation of digital journalists in Nigeria](bit.ly/2ubNqGu)
+                  Title: [Data ladies, digital sensors and how to tell better stories](bit.ly/2Gbe075)
+                         bit.ly/2Gbe075
 
 
