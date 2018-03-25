@@ -5,7 +5,7 @@ Chapter is active with [Nkechi Okwuone](https://twitter.com/enkayfreda) serving 
 ### Number of active members:  
 ### Social Media Links:  
 **Follow us on twitter**: @CodeForNigeria_                                                                        
-**Twitter hashtag** = [#HHABJ](https://twitter.com/search?q=%23HHABJ&src=typd)            
+**Twitter hashtag** : [#HHABJ](https://twitter.com/search?q=%23HHABJ&src=typd)            
 **Follow us on Instagram**: @codefornigeria_                                                                  
 **Facebook**: [Hacks/Hackers Africa Facebook page](https://www.facebook.com/HacksHackersAfrica/)                
 **Medium**: [Hacks Hackers Africa](https://medium.com/hacks-hackers-africa)
