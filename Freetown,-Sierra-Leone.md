@@ -1,7 +1,7 @@
 <p align="center"><alt="Hacks Hackers Freetown/><br/><a href="https://groups.google.com/forum/#!forum/hackshackers-freetown">Hacks Hackers Freetown Google Group</a></p>
 
-### Status: INCUBATION
-Chapter is in incubation with Leonard Vibbi serving as Chapter Lead.  
+### Status: ACTIVE
+Chapter is active with Usman Khaliq serving as Chapter Lead.  
 ### Number of active members:  
 ### Social Media Links:  
 **Twitter**: Hashtag = [#HHFNA](https://twitter.com/search?f=tweets&q=%23hhfna&src=typd)  
