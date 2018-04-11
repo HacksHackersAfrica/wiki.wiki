@@ -11,6 +11,6 @@
 
 6. Finally, research has found that - in 90% of circumstances - artwork with a limited number of colours is better for legibility on images that are intended for either small screens or for audiences with little time.  
 
-### Resources  
+## Resources  
 [Academy visual identity and styling](https://github.com/CodeForAfrica/academy.AFRICA/wiki/Storylab-Academy-Visual-Identity-and-Styling)
 
