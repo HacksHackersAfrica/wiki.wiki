@@ -12,5 +12,6 @@
 6. Finally, research has found that - in 90% of circumstances - artwork with a limited number of colours is better for legibility on images that are intended for either small screens or for audiences with little time.  
 
 ## Resources  
+This is the Academy’s styling guide, to help you through creating Academy communications. Feel free to seek further clarifications from any of the Academy communications team.  
 [Academy visual identity and styling](https://github.com/CodeForAfrica/academy.AFRICA/wiki/Storylab-Academy-Visual-Identity-and-Styling)
 
