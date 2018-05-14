@@ -14,5 +14,5 @@
 ## Resources  
 Follow the link below for the Academy’s styling guide, to help you through creating Academy communications. Feel free to seek further clarifications from any of the Academy communications team.  
 
-[Academy visual identity and styling](https://github.com/CodeForAfrica/academy.AFRICA/wiki/Storylab-Academy-Visual-Identity-and-Styling)
+[Academy visual identity and styling](https://github.com/CodeForAfrica/academy.AFRICA/wiki/Academy-Visual-Identity-and-Styling)
 
