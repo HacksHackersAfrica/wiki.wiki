@@ -26,7 +26,7 @@ Here are three samples of what your meetup agenda for a 1.5hr event could look l
 30min - Q&A and Discussion<br/>
 30min - Drinks & Networking<br/>
 
-*Or, alternatively:*
+**Or, alternatively:**
 
 2.) Quick-Fire Presentations:
 
@@ -39,7 +39,7 @@ Here are three samples of what your meetup agenda for a 1.5hr event could look l
 30min - Q&A and Discussion<br/>
 30min - Drinks & Networking<br/>
 
-*Or, alternatively:*
+**Or, alternatively:**
 
 3.) Panel Discussion:
 
