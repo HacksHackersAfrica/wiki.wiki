@@ -50,9 +50,9 @@
       [Email](mailto:justinarenstein@gmail.com) Justin, or follow him on [Twitter](https://twitter.com/justinarenstein)
 
 
-  2. Pan-African Community Manager:<br/>
-     Lillian Nduati<br/>
-    [Email](mailto:lillian@codeforafrica.org ) Lillian, or follow her on [Twitter](https://twitter.com/NanaNduati)
+  2. Pan-African Project Manager:<br/>
+     Naima Mungai<br/>
+    [Email](mailto:naima@codeforafrica.org ) Naima, or follow her on [Twitter](https://twitter.com/TheAbikus)
 
 
   3. Southern Africa Community Manager:<br/> 
